@@ -1,0 +1,153 @@
+﻿osm_uid,osm_type,osm_id,nombre,tipo_espacio,conexion_internet,direccion,sitio_web,latitud,longitud,clave_inegi,alcaldia_oficial,wifi_mas_cercano_id,distancia_min_wifi_m,wifi_radio_150m,wifi_radio_200m
+node/9582856819,node,9582856819,Impact Hub,coworking,wlan,,https://mexicocity.impacthub.net/,19.4175108,-99.1651926,09015,Cuauhtémoc,CDSG-CC-AP02393,44.3,12,18
+node/11643161930,node,11643161930,Espacio Nativo,coworking,wlan,,,19.406568,-99.1870076,09016,Miguel Hidalgo,MC09833,95.9,8,11
+way/1421204586,way,1421204586,Cubic Idea Co-working,coworking,wlan,Calle Colima 158,https://cubicidea.mx/,19.4198481,-99.1594331,09015,Cuauhtémoc,800755_P_AP_01,47.3,8,14
+way/1421029628,way,1421029628,Centraal,coworking,yes,Calle Zamora 187,https://www.centraal.com,19.4121346,-99.1806647,09015,Cuauhtémoc,CDSG-CC-AP07943,74.7,7,9
+node/5161034512,node,5161034512,Homework,coworking,wlan,Plaza de la República 9,https://homework.com.mx/,19.4365769,-99.1527662,09015,Cuauhtémoc,CDSG-CC-AP10306,20.3,4,7
+node/5371748978,node,5371748978,Call Center,coworking,wlan,,,19.4209149,-99.0947538,09017,Venustiano Carranza,CDSG-VC-AP03829,64.9,1,1
+node/5189141821,node,5189141821,Talleres estudiantiles,coworking,wlan,,,19.3248885,-99.180899,09003,Coyoacán,CETRAM_UNIVERSIDAD_AP_08,675.0,0,0
+node/4332340314,node,4332340314,Le Pain Quotidien,cafe_wifi,wlan,,,19.430727,-99.197493,09016,Miguel Hidalgo,CDSG-MH-AP07889,108.0,40,43
+way/527637680,way,527637680,Starbucks,cafe_wifi,yes,,,19.4419034,-99.1715452,09016,Miguel Hidalgo,CDSG-MH-AP13841,52.9,18,26
+node/11196610637,node,11196610637,Baia Café,cafe_wifi,wlan,Avenida Campos Elíseos 199,https://baiacafe.com/,19.4282896,-99.1925629,09016,Miguel Hidalgo,CDSG-MH-AP03079,83.4,14,16
+node/3028723033,node,3028723033,Starbucks,cafe_wifi,yes,,,19.374039,-99.1784754,09014,Benito Juárez,Felix Cuevas_AP_01,41.3,13,16
+node/6366212785,node,6366212785,Baveno,cafe_wifi,wlan,,,19.4135082,-99.163012,09015,Cuauhtémoc,STE_L2_024_AP_01,2.7,12,18
+node/4622762992,node,4622762992,Village Café,cafe_wifi,wlan,Avenida Porfirio Diaz 69A,,19.3794234,-99.1793928,09014,Benito Juárez,CDSG-BJ-AP02992,42.7,11,15
+way/526137961,way,526137961,"La Dosis Tostaduría, expendio de café y cafetería",cafe_wifi,wlan,Calle Petén 133,,19.3988733,-99.1523829,09014,Benito Juárez,CDSG-BJ-AP14250,19.0,11,17
+node/4148047313,node,4148047313,El Mundo del Café,cafe_wifi,yes,,,19.3520776,-99.1630246,09003,Coyoacán,CDSG-CO-AP06492,62.8,10,14
+node/4701787576,node,4701787576,Tierra Garat Café,cafe_wifi,wlan,,,19.4297128,-99.1630521,09015,Cuauhtémoc,CDSG-CC-AP02679,70.8,10,12
+node/5438876722,node,5438876722,Café del Barrio,cafe_wifi,wlan,,,19.3511825,-99.1631874,09003,Coyoacán,MC02677,53.8,10,18
+node/12599925131,node,12599925131,Starbucks,cafe_wifi,wlan,,,19.372639,-99.1728341,09014,Benito Juárez,CDSG-BJ-AP02761,34.7,10,13
+node/2133330373,node,2133330373,La Pebeta,cafe_wifi,wlan,,,19.4247758,-99.156165,09015,Cuauhtémoc,CDSG-CC-AP02615,24.7,9,13
+way/671951762,way,671951762,Starbucks,cafe_wifi,wlan,Avenida Revolución 702,,19.3838697,-99.1864586,09014,Benito Juárez,MC02171,37.0,9,14
+node/4148050793,node,4148050793,El Mundo del Café,cafe_wifi,yes,Calle Centenario 33,,19.3514814,-99.1636498,09003,Coyoacán,MC14210,10.5,8,12
+node/4440588590,node,4440588590,El Patio Café,cafe_wifi,wlan,Calle Petén 680,,19.3738739,-99.1556192,09014,Benito Juárez,MC02021,42.4,8,10
+node/4657810590,node,4657810590,Enhorabuena,cafe_wifi,wlan,Calle Atlixco 13,,19.4156299,-99.1729258,09015,Cuauhtémoc,CDSG-CC-AP02338,41.5,8,11
+node/5203619721,node,5203619721,Marabunta café + libreria,cafe_wifi,wlan,Avenida Miguel Ángel de Quevedo 485c,http://www.facebook.com/marabuntacafe,19.3451952,-99.1702025,09003,Coyoacán,MC03338,31.7,8,12
+node/11757237430,node,11757237430,Pepita Cafe,cafe_wifi,wlan,,,19.4354728,-99.1305206,09015,Cuauhtémoc,CDSG-CC-AP02542,100.6,8,17
+node/11892538328,node,11892538328,Once Once Café,cafe_wifi,yes,Calle La Morena 1206,,19.3984346,-99.1512986,09014,Benito Juárez,MC01812,22.1,8,12
+node/14029082902,node,14029082902,Curva Café de Especialidad,cafe_wifi,wlan,Calle Artículo 123 126,,19.4331189,-99.1496361,09015,Cuauhtémoc,MC03889,64.3,8,10
+node/3777034201,node,3777034201,Café La Victoria,cafe_wifi,yes,Avenida Miguel Ángel de Quevedo,,19.3440686,-99.1607476,09003,Coyoacán,MC02914,70.4,7,11
+node/4252006143,node,4252006143,Chapata Vive,cafe_wifi,wlan,Avenida Diagonal San Antonio 1410,,19.3968729,-99.1547967,09014,Benito Juárez,CDSG-BJ-AP02810,35.4,7,14
+node/4252008096,node,4252008096,Café De Raíz,cafe_wifi,wlan,Calle Mérida 132,,19.417507,-99.1569442,09015,Cuauhtémoc,CDSG-CC-AP10267,35.6,7,10
+node/7070336785,node,7070336785,Quentin,cafe_wifi,wlan,Avenida Amsterdam 67,,19.4148845,-99.1698696,09015,Cuauhtémoc,CDSG-CC-AP10197,35.5,7,9
+node/8406305035,node,8406305035,Gran Cibeles Cafe,cafe_wifi,wlan,,,19.4199893,-99.1673126,09015,Cuauhtémoc,MC04186,43.3,7,10
+node/8843502571,node,8843502571,Espressino,cafe_wifi,wlan,Miravalle 932,https://espressinocoffee.com/,19.3600051,-99.140726,09014,Benito Juárez,MC14798,20.8,7,10
+node/9464711727,node,9464711727,Cafeleería,cafe_wifi,yes,Calzada Taxqueña 1832-B,https://cafeleeria.org,19.3374898,-99.1214969,09003,Coyoacán,MC03308,76.7,7,16
+node/9945775718,node,9945775718,Dr Cycle Café Taller,cafe_wifi,wlan,Calle Miguel E. Schultz 26C,,19.4399911,-99.1600389,09015,Cuauhtémoc,CDSG-CC-AP05398,58.3,7,8
+way/30910897,way,30910897,Starbucks,cafe_wifi,wlan,Avenida Insurgentes Sur 1743,,19.3591079,-99.1840026,09010,Álvaro Obregón,MC00327,18.6,7,10
+way/787999878,way,787999878,Maria Dolores Cafe,cafe_wifi,wlan,,,19.2223454,-98.9954289,09009,Milpa Alta,CDSG-MA-AP01711,71.5,7,8
+way/1373906241,way,1373906241,Café Negro,cafe_wifi,wlan,,,19.3500045,-99.1641489,09003,Coyoacán,CDSG-CO-AP06566,76.6,7,8
+node/2133330367,node,2133330367,Starbucks,cafe_wifi,yes,,,19.4131627,-99.1673216,09015,Cuauhtémoc,CDSG-CC-AP08034,23.1,6,10
+node/3649527397,node,3649527397,Starbucks,cafe_wifi,wlan,,,19.4064022,-99.1717397,09015,Cuauhtémoc,CDSG-CC-AP00787,57.6,6,9
+node/3677657438,node,3677657438,Juan Valdez Café,cafe_wifi,yes,Avenida Tamaulipas 61,,19.4121767,-99.1735455,09015,Cuauhtémoc,CDSG-CC-AP10156,7.3,6,10
+node/4103943390,node,4103943390,Chiquitito Café,cafe_wifi,wlan,Calle Alfonso Reyes 232,http://www.chiquititocafe.com/,19.4069519,-99.1730167,09015,Cuauhtémoc,CDSG-CC-AP07856,43.5,6,10
+node/4190081121,node,4190081121,Starbucks,cafe_wifi,yes,,,19.3624472,-99.1831224,09014,Benito Juárez,CDSG-BJ-AP05506,26.9,6,9
+node/4340248803,node,4340248803,Aurelia,cafe_wifi,wlan,Francisco Sosa 202,,19.3488171,-99.1716262,09003,Coyoacán,81_SP_CASA_DE_LA_CULTURA_JESUS_REYES_HEROLES_AP01,68.5,6,8
+node/4470120166,node,4470120166,Le Pain Quotidien,cafe_wifi,wlan,Avenida Amsterdam 309,,19.4144142,-99.1665671,09015,Cuauhtémoc,MC04037,27.6,6,16
+node/6279065885,node,6279065885,Anversa,cafe_wifi,wlan,Calle José Marti 38,https://www.sindelantal.mx/delivery/miguel-hidalgo-df/anversa-sucursal-tacubaya-escandon,19.403375,-99.1850527,09016,Miguel Hidalgo,CDSG-MH-AP00861,38.6,6,13
+node/9180716519,node,9180716519,Lunarena Turkish coffee,cafe_wifi,wlan,,,19.4083113,-99.1800091,09015,Cuauhtémoc,CDSG-CC-AP10203,17.0,6,10
+node/9251312117,node,9251312117,Santo domingo,cafe_wifi,wlan,,,19.4144317,-99.1690972,09015,Cuauhtémoc,CDSG-CC-AP09121,20.8,6,9
+node/11509178869,node,11509178869,Raku Café,cafe_wifi,wlan,Calle Sinaloa 188,https://rakucafe.com/,19.4196005,-99.1721109,09015,Cuauhtémoc,CDSG-CC-AP02606,71.7,6,9
+node/12437623201,node,12437623201,Tierra Garat,cafe_wifi,wlan,Avenida Paseo de la Reforma,,19.4276895,-99.1684403,09015,Cuauhtémoc,CDSG-CC-AP05335,60.1,6,11
+node/12578248280,node,12578248280,Rooibos Café de Barrio,cafe_wifi,wlan,,,19.3719579,-99.1741654,09014,Benito Juárez,CDSG-BJ-AP09245,66.2,6,14
+node/12637909798,node,12637909798,Cielito Querido Café,cafe_wifi,yes,,,19.3639744,-99.1818264,09014,Benito Juárez,CDSG-BJ-AP05505,30.2,6,7
+node/12974814203,node,12974814203,Cuhtli,cafe_wifi,wlan,Avenida Guillermo Pérez Valenzuela 90,,19.3510273,-99.1718787,09003,Coyoacán,MC03346,30.3,6,7
+node/484177105,node,484177105,Sal y Dulce Artesanos,cafe_wifi,wlan,Calle Río Amazonas 62,,19.432335,-99.1643219,09015,Cuauhtémoc,CDSG-CC-AP10162,39.9,5,8
+node/2133330382,node,2133330382,Café Toscano,cafe_wifi,wlan,,,19.4217074,-99.1604968,09015,Cuauhtémoc,CDSG-CC-AP09123,1.5,5,10
+node/2134513013,node,2134513013,Starbucks,cafe_wifi,wlan,Avenida Juárez,,19.4348742,-99.146706,09015,Cuauhtémoc,CDSG-CC-AP00001,65.2,5,12
+node/3492948616,node,3492948616,Starbucks,cafe_wifi,wlan,,,19.3401485,-99.1900162,09010,Álvaro Obregón,MC00187,48.2,5,9
+node/4055689104,node,4055689104,El Callejón,cafe_wifi,wlan,,,19.3630115,-99.1461283,09014,Benito Juárez,CDSG-BJ-AP14116,44.5,5,11
+node/5912641388,node,5912641388,Tierra Garat,cafe_wifi,wlan,Calle Londres 361,,19.3541619,-99.1667202,09003,Coyoacán,CDSG-CO-AP14306,91.6,5,8
+node/6252122585,node,6252122585,Paradigma,cafe_wifi,wlan,,,19.4131511,-99.1642188,09015,Cuauhtémoc,CDSG-CC-AP02200,78.5,5,14
+node/6983205251,node,6983205251,Maison Kayser,cafe_wifi,wlan,Calle Tacuba,,19.4359083,-99.1389622,09015,Cuauhtémoc,CDSG-CC-AP07819,25.0,5,10
+node/9222028142,node,9222028142,VD Cafetería,cafe_wifi,yes,Calle Manuel María Contreras 10,VD Cafetería,19.442113,-99.1637985,09015,Cuauhtémoc,CDSG-CC-AP02402,63.8,5,7
+node/11023984640,node,11023984640,Estridente Café,cafe_wifi,yes,,,19.4374475,-99.1583629,09015,Cuauhtémoc,CDSG-CC-AP10580,76.0,5,9
+node/11261679337,node,11261679337,El Rincón de Tecolotl,cafe_wifi,wlan,Calle James Sullivan,,19.4333068,-99.1611855,09015,Cuauhtémoc,CDSG-CC-AP10290,54.4,5,10
+node/11477223808,node,11477223808,Holland Wafels,cafe_wifi,wlan,Calle Versalles 78,,19.428277,-99.1552597,09015,Cuauhtémoc,CDSG-CC-AP05376,30.7,5,9
+node/11495590046,node,11495590046,Distrito Fijo Club de Ciclismo,cafe_wifi,wlan,Calle Liverpool 61,https://dfcc.mx/,19.4267605,-99.1592153,09015,Cuauhtémoc,CDSG-CC-AP10213,68.3,5,10
+node/13270698501,node,13270698501,Tierra Garat Café y Chocolate,cafe_wifi,wlan,Calle Nueva York 178,https://www.tierragarat.mx/,19.3914452,-99.177126,09014,Benito Juárez,CDSG-BJ-AP02906,10.2,5,7
+node/14329353001,node,14329353001,TIERRA GARAT,cafe_wifi,yes,XOCHICALCO 121,,19.3971596,-99.1537258,09014,Benito Juárez,MC02112,20.4,5,8
+way/526360839,way,526360839,Starbucks,cafe_wifi,yes,,,19.3690072,-99.156026,09014,Benito Juárez,CDSG-BJ-AP00433,54.0,5,10
+node/1677312827,node,1677312827,"Café ""El embrujo de Chiapas""",cafe_wifi,wlan,,,19.4775846,-99.1246886,09005,Gustavo A. Madero,CDSG-GM-AP11117,51.5,4,7
+node/2133330372,node,2133330372,Starbucks,cafe_wifi,wlan,,,19.4166886,-99.159676,09015,Cuauhtémoc,CDSG-CC-AP10263,32.2,4,10
+node/2981642741,node,2981642741,Finca Kafeto,cafe_wifi,wlan,Avenida Emilio Castelar 107,,19.4302864,-99.1969769,09016,Miguel Hidalgo,CDSG-MH-AP13549,50.5,4,5
+node/4009126190,node,4009126190,Jarocho,cafe_wifi,yes,,,19.4198343,-99.14012,09015,Cuauhtémoc,CDSG-CC-AP02313,54.3,4,8
+node/4268154254,node,4268154254,Café San Diego,cafe_wifi,yes,,,19.3553144,-99.1502424,09003,Coyoacán,MC03272,25.5,4,6
+node/4340195747,node,4340195747,Café Ruta de la Seda,cafe_wifi,wlan,Aurora 1 Bis,https://www.caferutadelaseda.com/,19.3481673,-99.1694442,09003,Coyoacán,CDSG-CO-AP14482,105.8,4,6
+node/4532801505,node,4532801505,Chai,cafe_wifi,wlan,Calle Galileo 38,https://www.chai.com.mx/,19.4302813,-99.1929935,09016,Miguel Hidalgo,CDSG-MH-AP03080,20.0,4,7
+node/4629686381,node,4629686381,Nugat,cafe_wifi,yes,,,19.387575,-99.2476895,09004,Cuajimalpa de Morelos,CDSG-CA-AP13526,110.7,4,5
+node/5018934406,node,5018934406,CREPAS LA ESQUINITA,cafe_wifi,yes,MANZANA 2 GRUPO 1 1,,19.3889306,-99.2037076,09010,Álvaro Obregón,CDSG-AO-AP06341,75.4,4,18
+node/5193083423,node,5193083423,Starbucks,cafe_wifi,yes,Boulevard Picacho Ajusco 557,https://starbucks.com.mx,19.2917006,-99.2171087,09012,Tlalpan,CDSG-TN-AP03649,78.3,4,6
+node/5365472668,node,5365472668,Starbucks,cafe_wifi,wlan,,,19.4300806,-99.2068232,09016,Miguel Hidalgo,MC09565,53.5,4,16
+node/6220140985,node,6220140985,Picorete Salivón,cafe_wifi,wlan,Cozumel 7,,19.4212546,-99.1715752,09015,Cuauhtémoc,CDSG-CC-AP02622,62.4,4,8
+node/6281765686,node,6281765686,Demente Café,cafe_wifi,wlan,Calle Tennessee 39,,19.3868555,-99.1764014,09014,Benito Juárez,CDSG-BJ-AP05492,106.5,4,6
+node/8952630421,node,8952630421,Coff & Breiq,cafe_wifi,wlan,818,,19.3635003,-99.1527946,09014,Benito Juárez,CDSG-BJ-AP14120,57.4,4,5
+node/9029813924,node,9029813924,EMIR CONDESA,cafe_wifi,wlan,Calle Atlixco 168,https://www.emircafe.mx/,19.4092879,-99.1764664,09015,Cuauhtémoc,CDSG-CC-AP00792,100.2,4,7
+node/9630394644,node,9630394644,Signora Mariola,cafe_wifi,yes,Calle Lago Tangañica 75,https://www.facebook.com/signoramariola,19.4382494,-99.1930914,09016,Miguel Hidalgo,CDSG-MH-AP03106,57.0,4,8
+node/10602350589,node,10602350589,Boicot Café (Coyoacán),cafe_wifi,wlan,Calle Felipe Carillo Puerto 4,https://www.boicotcafe.com/,19.3485688,-99.1631964,09003,Coyoacán,CDSG-CO-AP03279,50.8,4,7
+node/11458373394,node,11458373394,Chez Vous #Timecafé,cafe_wifi,wlan,Calle Marsella 81,https://chezvoustimecafe.com/,19.4248913,-99.1608592,09015,Cuauhtémoc,MC04183,64.9,4,14
+node/12290971701,node,12290971701,Santa Elena Café,cafe_wifi,wlan,Calle Oriente 91,,19.4624475,-99.1189056,09005,Gustavo A. Madero,801176_P_AP_01,92.0,4,5
+node/12763263101,node,12763263101,Nice Day Coffee,cafe_wifi,wlan,Calle Río Pánuco 165,https://www.nicedaymx.com/,19.4288169,-99.1715836,09015,Cuauhtémoc,CDSG-CC-AP02683,40.4,4,9
+node/13060122803,node,13060122803,Cuenta Ovejas Café,cafe_wifi,wlan,Calle Isaac Newton 53,,19.4307591,-99.1919671,09016,Miguel Hidalgo,MC09756,100.2,4,5
+node/14135933102,node,14135933102,Chez Vous #Timecafe,cafe_wifi,wlan,Bucareli 35,http://chezvoustimecafe.com,19.4332421,-99.1508179,09015,Cuauhtémoc,CDSG-CC-AP10210,34.5,4,11
+node/14173730669,node,14173730669,Casa Comunal,cafe_wifi,yes,Calle Cumbres de Maltrata 376 B,https://instagram.com/casacomunalmx,19.3911862,-99.1503301,09014,Benito Juárez,CDSG-BJ-AP02811,35.3,4,7
+way/536477943,way,536477943,Starbucks,cafe_wifi,wlan,Periférico Sur,,19.3286305,-99.2123933,09008,La Magdalena Contreras,MC09230,36.2,4,4
+way/919752027,way,919752027,La Caravana - Juegos de Mesa,cafe_wifi,wlan,Calle Fresas 59,https://www.facebook.com/LaCaravanaJuegosCDMX/,19.3778447,-99.175602,09014,Benito Juárez,CDSG-BJ-AP02760,84.5,4,6
+way/927367051,way,927367051,Carabina 30-30,cafe_wifi,yes,Avenida Escuinapa,,19.3329258,-99.1730763,09003,Coyoacán,CDSG-CO-AP14633,42.9,4,8
+node/2134513015,node,2134513015,Starbucks,cafe_wifi,wlan,,,19.4324145,-99.1548119,09015,Cuauhtémoc,CDSG-CC-AP05363,40.1,3,5
+node/3484587996,node,3484587996,La Celostina,cafe_wifi,wlan,Calle Matías Romero 1454,https://lacelostina.mx,19.379135,-99.1564383,09014,Benito Juárez,CDSG-BJ-AP06458,27.1,3,6
+node/3613015484,node,3613015484,Azul Café,cafe_wifi,wlan,Calle Isla de Soto,,19.5058368,-99.1589805,09005,Gustavo A. Madero,CDSG-GM-AP11216,97.1,3,4
+node/3777061262,node,3777061262,BB & BB,cafe_wifi,yes,,,19.3357249,-99.1807499,09003,Coyoacán,CDSG-CO-AP14367,48.1,3,5
+node/3954647606,node,3954647606,Caffe Larte,cafe_wifi,yes,Ignacio Allende,,19.3699923,-99.0723028,09007,Iztapalapa,CDSG-IA-AP00681,14.0,3,4
+node/4101116891,node,4101116891,Café Moreno,cafe_wifi,wlan,Ajusco 81,,19.3620048,-99.1488215,09014,Benito Juárez,CDSG-BJ-AP02867,73.3,3,9
+node/4337116290,node,4337116290,Cielito Querido Café Dos Patios,cafe_wifi,wlan,,,19.437213,-99.1868864,09016,Miguel Hidalgo,MC09766,48.5,3,5
+node/4454347791,node,4454347791,Cafetería Calle Qatro,cafe_wifi,wlan,Blv. Picacho Ajusco,,19.2768715,-99.2092565,09012,Tlalpan,CDSG-TN-AP04042,49.2,3,12
+node/4606028197,node,4606028197,Café Regina,cafe_wifi,wlan,Calle Regina 24,,19.4281117,-99.1379609,09015,Cuauhtémoc,CDSG-CC-AP02525,114.8,3,7
+node/5618552421,node,5618552421,The Basement Coffee,cafe_wifi,yes,Guillermo González Camarena 999,www.facebook.com/TheBasementCoffee/,19.3667526,-99.2631787,09010,Álvaro Obregón,CDSG-AO-AP04385,56.3,3,4
+node/5635154421,node,5635154421,Crescendo,cafe_wifi,wlan,,,19.347149,-99.1509675,09003,Coyoacán,CDSG-CO-AP14462,73.1,3,5
+node/10783310905,node,10783310905,niddo café,cafe_wifi,wlan,Calle Praga 24,https://www.niddo.mx/,19.4244757,-99.1694611,09015,Cuauhtémoc,MC04069,46.8,3,8
+node/11247032637,node,11247032637,Chez Vous #Timecafe,cafe_wifi,wlan,Boulevard Miguel de Cervantes Saavedra 41,https://chezvoustimecafe.com/,19.4409104,-99.1935627,09016,Miguel Hidalgo,CDSG-MH-AP13522,21.3,3,6
+node/12578267441,node,12578267441,Cielito Querido Café,cafe_wifi,wlan,,,19.3704504,-99.1745315,09014,Benito Juárez,CDSG-BJ-AP06471,19.9,3,9
+node/13113062154,node,13113062154,La Caja de Cristal,cafe_wifi,wlan,Calle Isaac Newton 186,http://lacajadecristal.com,19.4347161,-99.1873621,09016,Miguel Hidalgo,CDSG-MH-AP07902,78.0,3,6
+node/14427240101,node,14427240101,Tilia,cafe_wifi,wlan,Calle Colima 226,,19.4192084,-99.1623484,09015,Cuauhtémoc,CDSG-CC-AP06636,53.2,3,7
+way/245762120,way,245762120,Café Literario,cafe_wifi,wlan,,,19.3276102,-99.1418582,09003,Coyoacán,CDSG-CO-AP03465,43.7,3,7
+way/554780516,way,554780516,Lavalux,cafe_wifi,wlan,,,19.323214,-99.0758454,09007,Iztapalapa,CDSG-IA-AP15668,93.5,3,6
+way/556915529,way,556915529,Cafe Con Leche,cafe_wifi,yes,Calle 23,,19.4211544,-99.0972752,09017,Venustiano Carranza,CDSG-VC-AP12008,44.2,3,8
+way/608461425,way,608461425,Starbucks,cafe_wifi,yes,Fray Servando Teresa de Mier 964,,19.4177686,-99.1022725,09017,Venustiano Carranza,CDSG-VC-AP01593,25.4,3,6
+node/2425965082,node,2425965082,Yopping´s,cafe_wifi,wlan,Esteban Chavero 18,Yopping's frozen yogurt & coffee | Facebook,19.2896153,-99.014346,09011,Tláhuac,CDSG-TC-AP04155,101.0,2,2
+node/2682783369,node,2682783369,Starbucks,cafe_wifi,wlan,,,19.439178,-99.2032103,09016,Miguel Hidalgo,CDSG-MH-AP13537,102.5,2,3
+node/3048159910,node,3048159910,Bajo Cero,cafe_wifi,yes,,,19.3809246,-99.1679333,09014,Benito Juárez,CDSG-BJ-AP02706,73.8,2,4
+node/3676904709,node,3676904709,Manduca,cafe_wifi,wlan,Avenida Nuevo León,,19.4097181,-99.1729106,09015,Cuauhtémoc,CDSG-CC-AP08028,54.6,2,12
+node/3740432409,node,3740432409,Starbucks,cafe_wifi,yes,,,19.4314654,-99.1827994,09016,Miguel Hidalgo,CDSG-MH-AP03207,84.8,2,9
+node/4055689103,node,4055689103,Cafetopía,cafe_wifi,yes,Pirineos 70,,19.3617009,-99.144931,09014,Benito Juárez,CDSG-BJ-AP02868,23.8,2,6
+node/4213001090,node,4213001090,Aimeé Café,cafe_wifi,wlan,Chilpancingo 7,,19.40998,-99.1703021,09015,Cuauhtémoc,CDSG-CC-AP10191,45.0,2,12
+node/4222791152,node,4222791152,Hey! Brew Bar,cafe_wifi,yes,Calle Texas 81,,19.3922626,-99.1791165,09014,Benito Juárez,CDSG-BJ-AP02902,12.6,2,6
+node/4400539790,node,4400539790,Distinto Café,cafe_wifi,wlan,Bélgica 506,https://twitter.com/distintoC,19.366972,-99.1457217,09014,Benito Juárez,CDSG-BJ-AP07969,35.3,2,5
+node/4750114402,node,4750114402,Punta del Cielo,cafe_wifi,yes,,,19.3356161,-99.1608985,09003,Coyoacán,CDSG-CO-AP03320,59.6,2,3
+node/4825811221,node,4825811221,Starbucks,cafe_wifi,wlan,,,19.4243681,-99.1845926,09016,Miguel Hidalgo,CDSG-MH-AP03107,49.0,2,3
+node/5022838521,node,5022838521,Dulce Romita,cafe_wifi,wlan,Tepic 5A,,19.4073923,-99.1602992,09015,Cuauhtémoc,CDSG-CC-AP00137,74.9,2,4
+node/9220123617,node,9220123617,Brown caffeine lab,cafe_wifi,wlan,Calle Tonalá 313,,19.4068846,-99.1599318,09015,Cuauhtémoc,CDSG-CC-AP00137,127.2,2,5
+node/13158293801,node,13158293801,M+,cafe_wifi,wlan,,,19.2997759,-99.1093109,09003,Coyoacán,CDSG-CO-AP03329,9.7,2,3
+node/13724006278,node,13724006278,Sala del Café,cafe_wifi,wlan,,,19.4254161,-99.1860893,09016,Miguel Hidalgo,CDSG-MH-AP03231,114.9,2,3
+node/14331170401,node,14331170401,Tierra Garat Rodríguez Saro,cafe_wifi,wlan,Calle Rodríguez Saro 300,,19.3657832,-99.1757488,09014,Benito Juárez,CDSG-BJ-AP02725,79.4,2,5
+way/790589543,way,790589543,Cafeteria el Unicornio,cafe_wifi,yes,,,19.2034237,-99.0464207,09009,Milpa Alta,CDSG-MA-AP16424,30.1,2,3
+node/3045991220,node,3045991220,La Karpa,cafe_wifi,yes,Entrada Ibero,,19.3687924,-99.2638085,09010,Álvaro Obregón,CDSG-AO-AP07843,136.2,1,1
+node/3517364982,node,3517364982,Starbucks,cafe_wifi,wlan,,,19.3127388,-99.1362888,09003,Coyoacán,CDSG-CO-AP06516,126.6,1,4
+node/3657221917,node,3657221917,Starbucks,cafe_wifi,wlan,Avenida Canal de Tezontle 1512,,19.3841182,-99.0829431,09007,Iztapalapa,CDSG-IA-AP16051,134.0,1,2
+node/4348835091,node,4348835091,Café Avellaneda,cafe_wifi,wlan,Higuera 40,,19.3482498,-99.1606896,09003,Coyoacán,MC02921,22.4,1,5
+node/5196890403,node,5196890403,Starbucks,cafe_wifi,wlan,San Jeronimo 819,,19.3297947,-99.2159943,09008,La Magdalena Contreras,CDSG-MC-AP00181,147.9,1,1
+node/5494944435,node,5494944435,Starbucks,cafe_wifi,wlan,Lago Zurich,,19.4396943,-99.202852,09016,Miguel Hidalgo,CDSG-MH-AP13521,46.1,1,3
+node/5873077053,node,5873077053,Cafe de la Paz,cafe_wifi,yes,Procuraduria General de Justicia,,19.4180611,-99.089084,09017,Venustiano Carranza,CDSG-VC-AP11911,16.0,1,5
+node/7364557911,node,7364557911,Starbucks,cafe_wifi,yes,,,19.3557863,-99.276221,09004,Cuajimalpa de Morelos,CDSG-CA-AP05894,110.7,1,1
+node/8603455242,node,8603455242,Cafeteria Mary,cafe_wifi,yes,5 de Mayo;Calle 5 de Mayo 14,,19.347683,-99.0249145,09007,Iztapalapa,STA MA AZTAHUACAN (PBLO)-01,47.1,1,4
+node/9977106390,node,9977106390,Cinnabon La Noria,cafe_wifi,wlan,Avenida Paseo Bosque de la Reforma 1433,,19.3885518,-99.2629615,09004,Cuajimalpa de Morelos,CDSG-CA-AP05860,45.7,1,3
+node/11006453105,node,11006453105,Loretto,cafe_wifi,wlan,,,19.3605596,-99.2912764,09004,Cuajimalpa de Morelos,MC03531,84.3,1,2
+way/526466466,way,526466466,La Trigueña - Pan para todos,cafe_wifi,wlan,Calle Nicolás San Juan 570,,19.3917108,-99.1612121,09014,Benito Juárez,CDSG-BJ-AP02789,68.8,1,6
+way/1373541319,way,1373541319,El Olvidado,cafe_wifi,wlan,Venustiano Carranza 267,,19.3488657,-99.1688547,09003,Coyoacán,CDSG-CO-AP14482,40.3,1,6
+node/1412301629,node,1412301629,Cafetería Diseño Industrial,cafe_wifi,wlan,,,19.3322765,-99.1831899,09003,Coyoacán,CDSG-CO-AP16930,384.1,0,0
+node/8685657239,node,8685657239,Starbucks,cafe_wifi,yes,,,19.4144642,-99.2443013,09016,Miguel Hidalgo,CDSG-MH-AP03078,412.2,0,0
+node/8843433651,node,8843433651,Cocoa,cafe_wifi,yes,,,19.3743734,-99.2526362,09010,Álvaro Obregón,CDSG-AO-AP07815,230.3,0,0
+node/14118080594,node,14118080594,Starbucks,cafe_wifi,wlan,Calle Guillermo González Camarena 1500,,19.3648318,-99.2655422,09004,Cuajimalpa de Morelos,CDSG-CA-AP05843,222.4,0,0
+way/54580360,way,54580360,Cafetería de la UAM Xochimilco,cafe_wifi,wlan,Calzada del Hueso 1100,,19.3048187,-99.1022689,09003,Coyoacán,CDSG-CO-AP03448,299.1,0,0
+way/412867348,way,412867348,Del Rancho al Castillo,cafe_wifi,wlan,,,19.2964201,-99.2413988,09008,La Magdalena Contreras,CDSG-MC-AP05299,168.0,0,2
+way/719957490,way,719957490,Starbucks,cafe_wifi,wlan,,,19.3581238,-99.2686319,09004,Cuajimalpa de Morelos,CDSG-CA-AP05848,386.3,0,0

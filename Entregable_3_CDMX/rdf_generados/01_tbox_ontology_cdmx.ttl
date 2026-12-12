@@ -1,0 +1,154 @@
+@prefix vocab:    <http://datos.utpl.edu.ec/cdmx/ontology#> .
+@prefix schema:  <https://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+# ==============================================================================
+# TBOX: TENTATIVE KNOWLEDGE GRAPH SCHEMA (ENTREGABLE 2 - SCHEMA.ORG BASE)
+# ==============================================================================
+
+<http://datos.utpl.edu.ec/cdmx/ontology> a owl:Ontology ;
+    dcterms:title "CDMX Public Connectivity, Digital Divide and Workspace Ontology"@en ;
+    dcterms:creator "Carlos Valladares", "Sebastián Peñarreta" ;
+    dcterms:description "Tentative RDF/OWL vocabulary reusing Schema.org as the base schema to integrate CDMX ADIP Wi-Fi access points, OpenStreetMap workspaces, and INEGI 2020 Census indicators."@en ;
+    dcterms:created "2026-11-18"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:source
+        <https://datos.cdmx.gob.mx/dataset/puntosdeaccesowifienlaciudaddemexico> ,
+        <https://www.openstreetmap.org/> ,
+        <https://www.inegi.org.mx/programas/ccpv/2020/#microdatos> .
+
+# --- Domain Classes (aligned to Schema.org) ---
+vocab:Borough a owl:Class ;
+    rdfs:subClassOf schema:AdministrativeArea ;
+    rdfs:label "CDMX Territorial Borough"@en ;
+    rdfs:comment "One of the 16 official administrative boroughs (alcaldías) of Mexico City from INEGI 2020."@en .
+
+vocab:ConnectivityProgram a owl:Class ;
+    rdfs:subClassOf schema:GovernmentService ;
+    rdfs:label "Public Wi-Fi Connectivity Program"@en ;
+    rdfs:comment "Institutional public Wi-Fi deployment program operated by ADIP CDMX."@en .
+
+vocab:WifiAccessPoint a owl:Class ;
+    rdfs:subClassOf schema:CivicStructure ;
+    rdfs:label "Public Wi-Fi Access Point"@en ;
+    rdfs:comment "Free public Wi-Fi hotspot published in the ADIP CDMX dataset."@en .
+
+vocab:Workspace a owl:Class ;
+    rdfs:subClassOf schema:LocalBusiness ;
+    rdfs:label "Private Workspace with Internet"@en ;
+    rdfs:comment "Commercial coworking space or internet-enabled café extracted from OpenStreetMap."@en .
+
+vocab:CoworkingSpace a owl:Class ;
+    rdfs:subClassOf vocab:Workspace ;
+    rdfs:label "Coworking Space"@en .
+
+vocab:WifiCafe a owl:Class ;
+    rdfs:subClassOf vocab:Workspace, schema:CafeOrCoffeeShop ;
+    rdfs:label "Internet-Enabled Café"@en .
+
+# --- Reused Schema.org Classes ---
+# schema:GeoCoordinates                 (WGS84 latitude/longitude nodes)
+# schema:LocationFeatureSpecification   (reusable shared internet amenity nodes)
+# schema:Observation                    (time-varying census observations such as borough population)
+
+# --- Reused Schema.org Object Properties ---
+# schema:observationAbout      (schema:Observation -> vocab:Borough)
+# schema:containedInPlace      (schema:Place -> schema:AdministrativeArea / vocab:Borough)
+# schema:availableAtOrFrom     (vocab:ConnectivityProgram -> vocab:WifiAccessPoint)
+# schema:areaServed            (vocab:ConnectivityProgram -> vocab:Borough)
+# schema:geo                   (schema:Place -> schema:GeoCoordinates)
+# schema:amenityFeature        (vocab:Workspace -> schema:LocationFeatureSpecification)
+
+# --- Custom English Object Properties (only where inverse/spatial link is needed) ---
+vocab:belongsToProgram a owl:ObjectProperty ;
+    owl:inverseOf schema:availableAtOrFrom ;
+    rdfs:domain vocab:WifiAccessPoint ;
+    rdfs:range vocab:ConnectivityProgram ;
+    rdfs:label "belongs to program"@en .
+
+vocab:nearWifiPoint a owl:ObjectProperty ;
+    rdfs:domain vocab:Workspace ;
+    rdfs:range vocab:WifiAccessPoint ;
+    rdfs:label "near public Wi-Fi access point (<= 150 m)"@en ;
+    rdfs:comment "Geodesic Haversine proximity link within 150 meters."@en .
+
+# --- Reused Schema.org Datatype Properties ---
+# (Note: resource URIs under data: serve as the global RDF identifier; redundant schema:identifier triples are omitted)
+# schema:name                  (xsd:string  - programa, nombre, alcaldia_oficial, observation label)
+# schema:latitude              (xsd:float   - on schema:GeoCoordinates)
+# schema:longitude             (xsd:float   - on schema:GeoCoordinates)
+# schema:address               (xsd:string  - direccion on vocab:Workspace)
+# schema:url                   (xsd:anyURI  - sitio_web on vocab:Workspace)
+# schema:isAccessibleForFree   (xsd:boolean - true on vocab:WifiAccessPoint)
+# schema:value                 (xsd:integer on population schema:Observation; xsd:string on schema:LocationFeatureSpecification)
+# schema:observationDate       (xsd:gYear   - census year "2020" on schema:Observation)
+
+# --- Custom English Datatype Properties (INEGI Census dwellings & OSM spatial metrics) ---
+vocab:inegiCode a owl:DatatypeProperty ;
+    rdfs:domain vocab:Borough ;
+    rdfs:range xsd:string ;
+    rdfs:label "INEGI geo-statistical code"@en .
+
+vocab:inhabitedDwellings a owl:DatatypeProperty ;
+    rdfs:domain vocab:Borough ;
+    rdfs:range xsd:integer ;
+    rdfs:label "total inhabited private dwellings (TVIVPARHAB)"@en .
+
+vocab:dwellingsWithInternet a owl:DatatypeProperty ;
+    rdfs:domain vocab:Borough ;
+    rdfs:range xsd:integer ;
+    rdfs:label "inhabited dwellings with Internet access (VPH_INTER)"@en .
+
+vocab:dwellingsWithComputer a owl:DatatypeProperty ;
+    rdfs:domain vocab:Borough ;
+    rdfs:range xsd:integer ;
+    rdfs:label "inhabited dwellings with computer or tablet (VPH_PC)"@en .
+
+vocab:dwellingsWithMobile a owl:DatatypeProperty ;
+    rdfs:domain vocab:Borough ;
+    rdfs:range xsd:integer ;
+    rdfs:label "inhabited dwellings with mobile phone (VPH_CEL)"@en .
+
+vocab:dwellingsWithoutInternet a owl:DatatypeProperty ;
+    rdfs:domain vocab:Borough ;
+    rdfs:range xsd:integer ;
+    rdfs:label "inhabited dwellings without Internet access (VPH_SINCINT)"@en .
+
+vocab:dwellingsWithoutICT a owl:DatatypeProperty ;
+    rdfs:domain vocab:Borough ;
+    rdfs:range xsd:integer ;
+    rdfs:label "inhabited dwellings without ICT devices (VPH_SINTIC)"@en .
+
+vocab:internetPenetrationPct a owl:DatatypeProperty ;
+    rdfs:domain vocab:Borough ;
+    rdfs:range xsd:float ;
+    rdfs:label "percentage of inhabited dwellings with Internet"@en .
+
+vocab:computerPenetrationPct a owl:DatatypeProperty ;
+    rdfs:domain vocab:Borough ;
+    rdfs:range xsd:float ;
+    rdfs:label "percentage of inhabited dwellings with computer"@en .
+
+vocab:osmGeometryType a owl:DatatypeProperty ;
+    rdfs:domain vocab:Workspace ;
+    rdfs:range xsd:string ;
+    rdfs:label "OpenStreetMap geometry primitive (node/way)"@en .
+
+vocab:nearestWifiDistanceMeters a owl:DatatypeProperty ;
+    rdfs:domain vocab:Workspace ;
+    rdfs:range xsd:float ;
+    rdfs:label "minimum geodesic distance to nearest public Wi-Fi point (meters)"@en .
+
+vocab:wifiCount150m a owl:DatatypeProperty ;
+    rdfs:domain vocab:Workspace ;
+    rdfs:range xsd:integer ;
+    rdfs:label "number of public Wi-Fi access points within 150 meters"@en .
+
+vocab:wifiCount200m a owl:DatatypeProperty ;
+    rdfs:domain vocab:Workspace ;
+    rdfs:range xsd:integer ;
+    rdfs:label "number of public Wi-Fi access points within 200 meters"@en .

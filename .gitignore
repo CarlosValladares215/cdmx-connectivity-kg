@@ -1,0 +1,27 @@
+# Archivos locales históricos / duplicados (no se suben a GitHub)
+_archivo_local/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Archivos temporales de Office / Windows / macOS
+~$*.docx
+~$*.xlsx
+~$*.pptx
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Comprimidos de entregas
+*.rar
+*.zip
+!Entregable_2_CDMX/iter_09_2020_csv.zip

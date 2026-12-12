@@ -1,0 +1,2995 @@
+@prefix data: <http://datos.utpl.edu.ec/cdmx/resource/> .
+@prefix schema: <https://schema.org/> .
+@prefix vocab: <http://datos.utpl.edu.ec/cdmx/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+data:workspace_node_10602350589 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CO-AP03279,
+        data:wifi_CDSG-CO-AP03291,
+        data:wifi_CDSG-CO-AP03302,
+        data:wifi_MC14813 ;
+    vocab:nearestWifiDistanceMeters "50.8"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 7 ;
+    schema:address "Calle Felipe Carillo Puerto 4"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_node_10602350589 ;
+    schema:name "Boicot Café (Coyoacán)"@es ;
+    schema:url <https://www.boicotcafe.com/> .
+
+data:workspace_node_10783310905 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP05336,
+        data:wifi_CDSG-CC-AP05345,
+        data:wifi_MC04069 ;
+    vocab:nearestWifiDistanceMeters "46.8"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 3 ;
+    vocab:wifiCount200m 8 ;
+    schema:address "Calle Praga 24"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_10783310905 ;
+    schema:name "niddo café"@es ;
+    schema:url <https://www.niddo.mx/> .
+
+data:workspace_node_11006453105 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_MC03531 ;
+    vocab:nearestWifiDistanceMeters "84.3"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 1 ;
+    vocab:wifiCount200m 2 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09004 ;
+    schema:geo data:geo_ws_node_11006453105 ;
+    schema:name "Loretto"@es .
+
+data:workspace_node_11023984640 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_800928_P_AP_01,
+        data:wifi_800928_P_AP_02,
+        data:wifi_CDSG-CC-AP05379,
+        data:wifi_CDSG-CC-AP06211,
+        data:wifi_CDSG-CC-AP10580 ;
+    vocab:nearestWifiDistanceMeters "76.0"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 5 ;
+    vocab:wifiCount200m 9 ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_11023984640 ;
+    schema:name "Estridente Café"@es .
+
+data:workspace_node_11196610637 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-MH-AP03079,
+        data:wifi_CDSG-MH-AP03085,
+        data:wifi_CDSG-MH-AP07928,
+        data:wifi_Campos_Eliseos_AP_01,
+        data:wifi_Campos_Eliseos_AP_02,
+        data:wifi_Campos_Eliseos_AP_03,
+        data:wifi_Campos_Eliseos_AP_04,
+        data:wifi_Campos_Eliseos_AP_05,
+        data:wifi_Campos_Eliseos_AP_06,
+        data:wifi_Campos_Eliseos_AP_07,
+        data:wifi_Campos_Eliseos_AP_08,
+        data:wifi_Campos_Eliseos_AP_09,
+        data:wifi_Campos_Eliseos_AP_10,
+        data:wifi_MC09748 ;
+    vocab:nearestWifiDistanceMeters "83.4"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 14 ;
+    vocab:wifiCount200m 16 ;
+    schema:address "Avenida Campos Elíseos 199"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09016 ;
+    schema:geo data:geo_ws_node_11196610637 ;
+    schema:name "Baia Café"@es ;
+    schema:url <https://baiacafe.com/> .
+
+data:workspace_node_11247032637 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-MH-AP13522,
+        data:wifi_MC05457,
+        data:wifi_MC09483 ;
+    vocab:nearestWifiDistanceMeters "21.3"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 3 ;
+    vocab:wifiCount200m 6 ;
+    schema:address "Boulevard Miguel de Cervantes Saavedra 41"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09016 ;
+    schema:geo data:geo_ws_node_11247032637 ;
+    schema:name "Chez Vous #Timecafe"@es ;
+    schema:url <https://chezvoustimecafe.com/> .
+
+data:workspace_node_11261679337 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP02684,
+        data:wifi_CDSG-CC-AP05383,
+        data:wifi_CDSG-CC-AP10290,
+        data:wifi_CDSG-CC-AP10578,
+        data:wifi_MC03949 ;
+    vocab:nearestWifiDistanceMeters "54.4"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 5 ;
+    vocab:wifiCount200m 10 ;
+    schema:address "Calle James Sullivan"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_11261679337 ;
+    schema:name "El Rincón de Tecolotl"@es .
+
+data:workspace_node_11458373394 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP02628,
+        data:wifi_CDSG-CC-AP05358,
+        data:wifi_MC04079,
+        data:wifi_MC04183 ;
+    vocab:nearestWifiDistanceMeters "64.9"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 14 ;
+    schema:address "Calle Marsella 81"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_11458373394 ;
+    schema:name "Chez Vous #Timecafé"@es ;
+    schema:url <https://chezvoustimecafe.com/> .
+
+data:workspace_node_11477223808 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP02375,
+        data:wifi_CDSG-CC-AP05354,
+        data:wifi_CDSG-CC-AP05376,
+        data:wifi_CDSG-CC-AP06648,
+        data:wifi_MC04071 ;
+    vocab:nearestWifiDistanceMeters "30.7"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 5 ;
+    vocab:wifiCount200m 9 ;
+    schema:address "Calle Versalles 78"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_11477223808 ;
+    schema:name "Holland Wafels"@es .
+
+data:workspace_node_11495590046 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_800874_P_AP_01,
+        data:wifi_800874_P_AP_02,
+        data:wifi_CDSG-CC-AP05357,
+        data:wifi_CDSG-CC-AP10208,
+        data:wifi_CDSG-CC-AP10213 ;
+    vocab:nearestWifiDistanceMeters "68.3"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 5 ;
+    vocab:wifiCount200m 10 ;
+    schema:address "Calle Liverpool 61"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_11495590046 ;
+    schema:name "Distrito Fijo Club de Ciclismo"@es ;
+    schema:url <https://dfcc.mx/> .
+
+data:workspace_node_11509178869 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP02587,
+        data:wifi_CDSG-CC-AP02606,
+        data:wifi_STE_L2_028_AP_01,
+        data:wifi_STE_L2_028_AP_02,
+        data:wifi_STE_L2_030_AP_01,
+        data:wifi_STE_L2_030_AP_02 ;
+    vocab:nearestWifiDistanceMeters "71.7"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 6 ;
+    vocab:wifiCount200m 9 ;
+    schema:address "Calle Sinaloa 188"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_11509178869 ;
+    schema:name "Raku Café"@es ;
+    schema:url <https://rakucafe.com/> .
+
+data:workspace_node_11643161930 a vocab:CoworkingSpace ;
+    vocab:nearWifiPoint data:wifi_802133_S_AP_01,
+        data:wifi_802133_S_AP_02,
+        data:wifi_CDSG-MH-AP00870,
+        data:wifi_CDSG-MH-AP16982,
+        data:wifi_MC09833,
+        data:wifi_MC09836,
+        data:wifi_MC12607,
+        data:wifi_MC12608 ;
+    vocab:nearestWifiDistanceMeters "95.9"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 8 ;
+    vocab:wifiCount200m 11 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09016 ;
+    schema:geo data:geo_ws_node_11643161930 ;
+    schema:name "Espacio Nativo"@es .
+
+data:workspace_node_11757237430 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_800756_S_AP_01,
+        data:wifi_800756_S_AP_02,
+        data:wifi_800790_S_AP_01,
+        data:wifi_800790_S_AP_02,
+        data:wifi_CDSG-CC-AP01338,
+        data:wifi_CDSG-CC-AP02211,
+        data:wifi_CDSG-CC-AP02542,
+        data:wifi_CDSG-CC-AP06196 ;
+    vocab:nearestWifiDistanceMeters "100.6"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 8 ;
+    vocab:wifiCount200m 17 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_11757237430 ;
+    schema:name "Pepita Cafe"@es .
+
+data:workspace_node_11892538328 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP02804,
+        data:wifi_CDSG-BJ-AP02805,
+        data:wifi_CDSG-BJ-AP14250,
+        data:wifi_MC01812,
+        data:wifi_MC02093,
+        data:wifi_MC02094,
+        data:wifi_MC02108,
+        data:wifi_MC02109 ;
+    vocab:nearestWifiDistanceMeters "22.1"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 8 ;
+    vocab:wifiCount200m 12 ;
+    schema:address "Calle La Morena 1206"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_11892538328 ;
+    schema:name "Once Once Café"@es .
+
+data:workspace_node_12290971701 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_801176_P_AP_01,
+        data:wifi_801176_P_AP_02,
+        data:wifi_CDSG-GM-AP06006,
+        data:wifi_CDSG-GM-AP11085 ;
+    vocab:nearestWifiDistanceMeters "92.0"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 5 ;
+    schema:address "Calle Oriente 91"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09005 ;
+    schema:geo data:geo_ws_node_12290971701 ;
+    schema:name "Santa Elena Café"@es .
+
+data:workspace_node_12437623201 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP02678,
+        data:wifi_CDSG-CC-AP05335,
+        data:wifi_CDSG-CC-AP05340,
+        data:wifi_CDSG-CC-AP05365,
+        data:wifi_CDSG-CC-AP07830,
+        data:wifi_El_Angel_AP_01 ;
+    vocab:nearestWifiDistanceMeters "60.1"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 6 ;
+    vocab:wifiCount200m 11 ;
+    schema:address "Avenida Paseo de la Reforma"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_12437623201 ;
+    schema:name "Tierra Garat"@es .
+
+data:workspace_node_12578248280 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP09245,
+        data:wifi_MC01954,
+        data:wifi_STE_L3_015_AP_01,
+        data:wifi_STE_L3_015_AP_02,
+        data:wifi_STE_L3_029_AP_01,
+        data:wifi_STE_L3_029_AP_02 ;
+    vocab:nearestWifiDistanceMeters "66.2"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 6 ;
+    vocab:wifiCount200m 14 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_12578248280 ;
+    schema:name "Rooibos Café de Barrio"@es .
+
+data:workspace_node_12578267441 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP06471,
+        data:wifi_MC01952,
+        data:wifi_MC01955 ;
+    vocab:nearestWifiDistanceMeters "19.9"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 3 ;
+    vocab:wifiCount200m 9 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_12578267441 ;
+    schema:name "Cielito Querido Café"@es .
+
+data:workspace_node_12599925131 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP02761,
+        data:wifi_CDSG-BJ-AP09245,
+        data:wifi_CDSG-BJ-AP14225,
+        data:wifi_MC01954,
+        data:wifi_STE_L3_015_AP_01,
+        data:wifi_STE_L3_015_AP_02,
+        data:wifi_STE_L3_016_AP_01,
+        data:wifi_STE_L3_016_AP_02,
+        data:wifi_STE_L3_029_AP_01,
+        data:wifi_STE_L3_029_AP_02 ;
+    vocab:nearestWifiDistanceMeters "34.7"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 10 ;
+    vocab:wifiCount200m 13 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_12599925131 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_node_12637909798 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP05505,
+        data:wifi_CDSG-BJ-AP06480,
+        data:wifi_CDSG-BJ-AP14142,
+        data:wifi_MC01858,
+        data:wifi_MC01860,
+        data:wifi_Teatro_de_los_Insurgentes_AP_01 ;
+    vocab:nearestWifiDistanceMeters "30.2"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 6 ;
+    vocab:wifiCount200m 7 ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_12637909798 ;
+    schema:name "Cielito Querido Café"@es .
+
+data:workspace_node_12763263101 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP02683,
+        data:wifi_MC03935,
+        data:wifi_MC03940,
+        data:wifi_MC03941 ;
+    vocab:nearestWifiDistanceMeters "40.4"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 9 ;
+    schema:address "Calle Río Pánuco 165"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_12763263101 ;
+    schema:name "Nice Day Coffee"@es ;
+    schema:url <https://www.nicedaymx.com/> .
+
+data:workspace_node_12974814203 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_800565_P_AP_01,
+        data:wifi_800565_P_AP_02,
+        data:wifi_CDSG-CO-AP03270,
+        data:wifi_CDSG-CO-AP06593,
+        data:wifi_MC03346,
+        data:wifi_MC03347 ;
+    vocab:nearestWifiDistanceMeters "30.3"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 6 ;
+    vocab:wifiCount200m 7 ;
+    schema:address "Avenida Guillermo Pérez Valenzuela 90"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_node_12974814203 ;
+    schema:name "Cuhtli"@es .
+
+data:workspace_node_13060122803 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-MH-AP03080,
+        data:wifi_CDSG-MH-AP13450,
+        data:wifi_MC09756,
+        data:wifi_MC09758 ;
+    vocab:nearestWifiDistanceMeters "100.2"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 5 ;
+    schema:address "Calle Isaac Newton 53"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09016 ;
+    schema:geo data:geo_ws_node_13060122803 ;
+    schema:name "Cuenta Ovejas Café"@es .
+
+data:workspace_node_13113062154 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-MH-AP03096,
+        data:wifi_CDSG-MH-AP07902,
+        data:wifi_CDSG-MH-AP07931 ;
+    vocab:nearestWifiDistanceMeters "78.0"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 3 ;
+    vocab:wifiCount200m 6 ;
+    schema:address "Calle Isaac Newton 186"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09016 ;
+    schema:geo data:geo_ws_node_13113062154 ;
+    schema:name "La Caja de Cristal"@es ;
+    schema:url <http://lacajadecristal.com> .
+
+data:workspace_node_13158293801 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CO-AP03329,
+        data:wifi_MC03393 ;
+    vocab:nearestWifiDistanceMeters "9.7"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 2 ;
+    vocab:wifiCount200m 3 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_node_13158293801 ;
+    schema:name "M+"@es .
+
+data:workspace_node_13270698501 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP02715,
+        data:wifi_CDSG-BJ-AP02906,
+        data:wifi_CDSG-BJ-AP06463,
+        data:wifi_CDSG-BJ-AP14056,
+        data:wifi_CDSG-BJ-AP14064 ;
+    vocab:nearestWifiDistanceMeters "10.2"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 5 ;
+    vocab:wifiCount200m 7 ;
+    schema:address "Calle Nueva York 178"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_13270698501 ;
+    schema:name "Tierra Garat Café y Chocolate"@es ;
+    schema:url <https://www.tierragarat.mx/> .
+
+data:workspace_node_13724006278 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_Antropologia_AP_01,
+        data:wifi_CDSG-MH-AP03231 ;
+    vocab:nearestWifiDistanceMeters "114.9"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 2 ;
+    vocab:wifiCount200m 3 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09016 ;
+    schema:geo data:geo_ws_node_13724006278 ;
+    schema:name "Sala del Café"@es .
+
+data:workspace_node_14029082902 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_1787_1985_AP_01,
+        data:wifi_1787_1985_AP_02,
+        data:wifi_268_1985_AP_01,
+        data:wifi_268_1985_AP_02,
+        data:wifi_CDSG-CC-AP10133,
+        data:wifi_CDSG-CC-AP10210,
+        data:wifi_CDSG-CC-AP10473,
+        data:wifi_MC03889 ;
+    vocab:nearestWifiDistanceMeters "64.3"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 8 ;
+    vocab:wifiCount200m 10 ;
+    schema:address "Calle Artículo 123 126"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_14029082902 ;
+    schema:name "Curva Café de Especialidad"@es .
+
+data:workspace_node_14118080594 a vocab:WifiCafe ;
+    vocab:nearestWifiDistanceMeters "222.4"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 0 ;
+    vocab:wifiCount200m 0 ;
+    schema:address "Calle Guillermo González Camarena 1500"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09004 ;
+    schema:geo data:geo_ws_node_14118080594 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_node_1412301629 a vocab:WifiCafe ;
+    vocab:nearestWifiDistanceMeters "384.1"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 0 ;
+    vocab:wifiCount200m 0 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_node_1412301629 ;
+    schema:name "Cafetería Diseño Industrial"@es .
+
+data:workspace_node_14135933102 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP02345,
+        data:wifi_CDSG-CC-AP02415,
+        data:wifi_CDSG-CC-AP10210,
+        data:wifi_CDSG-CC-AP10473 ;
+    vocab:nearestWifiDistanceMeters "34.5"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 11 ;
+    schema:address "Bucareli 35"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_14135933102 ;
+    schema:name "Chez Vous #Timecafe"@es ;
+    schema:url <http://chezvoustimecafe.com> .
+
+data:workspace_node_14173730669 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP02811,
+        data:wifi_CDSG-BJ-AP02816,
+        data:wifi_CDSG-BJ-AP02820,
+        data:wifi_MC02101 ;
+    vocab:nearestWifiDistanceMeters "35.3"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 7 ;
+    schema:address "Calle Cumbres de Maltrata 376 B"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_14173730669 ;
+    schema:name "Casa Comunal"@es ;
+    schema:url <https://instagram.com/casacomunalmx> .
+
+data:workspace_node_14329353001 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP02777,
+        data:wifi_CDSG-BJ-AP02810,
+        data:wifi_MC02098,
+        data:wifi_MC02112,
+        data:wifi_MC02146 ;
+    vocab:nearestWifiDistanceMeters "20.4"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 5 ;
+    vocab:wifiCount200m 8 ;
+    schema:address "XOCHICALCO 121"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_14329353001 ;
+    schema:name "TIERRA GARAT"@es .
+
+data:workspace_node_14331170401 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP02725,
+        data:wifi_MC01798 ;
+    vocab:nearestWifiDistanceMeters "79.4"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 2 ;
+    vocab:wifiCount200m 5 ;
+    schema:address "Calle Rodríguez Saro 300"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_14331170401 ;
+    schema:name "Tierra Garat Rodríguez Saro"@es .
+
+data:workspace_node_14427240101 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP06636,
+        data:wifi_CDSG-CC-AP10265,
+        data:wifi_CDSG-CC-AP10266 ;
+    vocab:nearestWifiDistanceMeters "53.2"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 3 ;
+    vocab:wifiCount200m 7 ;
+    schema:address "Calle Colima 226"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_14427240101 ;
+    schema:name "Tilia"@es .
+
+data:workspace_node_1677312827 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-GM-AP06111,
+        data:wifi_CDSG-GM-AP11117,
+        data:wifi_PILARES-CENDI_RAMON_CORONA_AP_01,
+        data:wifi_PILARES-CENDI_RAMON_CORONA_AP_02 ;
+    vocab:nearestWifiDistanceMeters "51.5"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 7 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09005 ;
+    schema:geo data:geo_ws_node_1677312827 ;
+    schema:name "Café \"El embrujo de Chiapas\""@es .
+
+data:workspace_node_2133330367 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP02629,
+        data:wifi_CDSG-CC-AP08034,
+        data:wifi_CDSG-CC-AP10189,
+        data:wifi_CDSG-CC-AP10199,
+        data:wifi_MC04037,
+        data:wifi_Sonora_AP_01 ;
+    vocab:nearestWifiDistanceMeters "23.1"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 6 ;
+    vocab:wifiCount200m 10 ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_2133330367 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_node_2133330372 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP02420,
+        data:wifi_CDSG-CC-AP10251,
+        data:wifi_CDSG-CC-AP10263,
+        data:wifi_CDSG-CC-AP10275 ;
+    vocab:nearestWifiDistanceMeters "32.2"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 10 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_2133330372 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_node_2133330373 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_800827_P_AP_01,
+        data:wifi_800827_P_AP_02,
+        data:wifi_CDSG-CC-AP02615,
+        data:wifi_CDSG-CC-AP02641,
+        data:wifi_CDSG-CC-AP05353,
+        data:wifi_CDSG-CC-AP05443,
+        data:wifi_MC00237,
+        data:wifi_MC02750,
+        data:wifi_MC14063 ;
+    vocab:nearestWifiDistanceMeters "24.7"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 9 ;
+    vocab:wifiCount200m 13 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_2133330373 ;
+    schema:name "La Pebeta"@es .
+
+data:workspace_node_2133330382 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_800829_P_AP_01,
+        data:wifi_800829_P_AP_02,
+        data:wifi_CDSG-CC-AP02435,
+        data:wifi_CDSG-CC-AP02643,
+        data:wifi_CDSG-CC-AP09123 ;
+    vocab:nearestWifiDistanceMeters "1.5"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 5 ;
+    vocab:wifiCount200m 10 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_2133330382 ;
+    schema:name "Café Toscano"@es .
+
+data:workspace_node_2134513013 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP00001,
+        data:wifi_CDSG-CC-AP00002,
+        data:wifi_CDSG-CC-AP00006,
+        data:wifi_CDSG-CC-AP02206,
+        data:wifi_Hidalgo_AP_01 ;
+    vocab:nearestWifiDistanceMeters "65.2"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 5 ;
+    vocab:wifiCount200m 12 ;
+    schema:address "Avenida Juárez"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_2134513013 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_node_2134513015 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP05363,
+        data:wifi_CDSG-CC-AP10219,
+        data:wifi_MC04062 ;
+    vocab:nearestWifiDistanceMeters "40.1"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 3 ;
+    vocab:wifiCount200m 5 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_2134513015 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_node_2425965082 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-TC-AP04155,
+        data:wifi_CDSG-TC-AP16627 ;
+    vocab:nearestWifiDistanceMeters "101.0"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 2 ;
+    vocab:wifiCount200m 2 ;
+    schema:address "Esteban Chavero 18"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09011 ;
+    schema:geo data:geo_ws_node_2425965082 ;
+    schema:name "Yopping´s"@es .
+
+data:workspace_node_2682783369 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-MH-AP13521,
+        data:wifi_CDSG-MH-AP13537 ;
+    vocab:nearestWifiDistanceMeters "102.5"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 2 ;
+    vocab:wifiCount200m 3 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09016 ;
+    schema:geo data:geo_ws_node_2682783369 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_node_2981642741 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-MH-AP07889,
+        data:wifi_CDSG-MH-AP07908,
+        data:wifi_CDSG-MH-AP13549,
+        data:wifi_CDSG-MH-AP13602 ;
+    vocab:nearestWifiDistanceMeters "50.5"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 5 ;
+    schema:address "Avenida Emilio Castelar 107"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09016 ;
+    schema:geo data:geo_ws_node_2981642741 ;
+    schema:name "Finca Kafeto"@es .
+
+data:workspace_node_3028723033 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP02990,
+        data:wifi_CDSG-BJ-AP05503,
+        data:wifi_Felix_Cuevas_AP_01,
+        data:wifi_Felix_Cuevas_AP_02,
+        data:wifi_MC01960,
+        data:wifi_MC01961,
+        data:wifi_MC02340,
+        data:wifi_MC04721,
+        data:wifi_MC04722,
+        data:wifi_STE_L3_026_AP_01,
+        data:wifi_STE_L3_026_AP_02,
+        data:wifi_STE_L3_048_AP_01,
+        data:wifi_STE_L3_048_AP_02 ;
+    vocab:nearestWifiDistanceMeters "41.3"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 13 ;
+    vocab:wifiCount200m 16 ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_3028723033 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_node_3045991220 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-AO-AP07843 ;
+    vocab:nearestWifiDistanceMeters "136.2"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 1 ;
+    vocab:wifiCount200m 1 ;
+    schema:address "Entrada Ibero"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09010 ;
+    schema:geo data:geo_ws_node_3045991220 ;
+    schema:name "La Karpa"@es .
+
+data:workspace_node_3048159910 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP02706,
+        data:wifi_CDSG-BJ-AP14005 ;
+    vocab:nearestWifiDistanceMeters "73.8"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 2 ;
+    vocab:wifiCount200m 4 ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_3048159910 ;
+    schema:name "Bajo Cero"@es .
+
+data:workspace_node_3484587996 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP06458,
+        data:wifi_CDSG-BJ-AP14161,
+        data:wifi_MC02031 ;
+    vocab:nearestWifiDistanceMeters "27.1"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 3 ;
+    vocab:wifiCount200m 6 ;
+    schema:address "Calle Matías Romero 1454"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_3484587996 ;
+    schema:name "La Celostina"@es ;
+    schema:url <https://lacelostina.mx> .
+
+data:workspace_node_3492948616 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-AO-AP12452,
+        data:wifi_Doctor_Galvez_AP_01,
+        data:wifi_Doctor_Galvez_AP_02,
+        data:wifi_MC00187,
+        data:wifi_MC00191 ;
+    vocab:nearestWifiDistanceMeters "48.2"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 5 ;
+    vocab:wifiCount200m 9 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09010 ;
+    schema:geo data:geo_ws_node_3492948616 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_node_3517364982 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CO-AP06516 ;
+    vocab:nearestWifiDistanceMeters "126.6"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 1 ;
+    vocab:wifiCount200m 4 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_node_3517364982 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_node_3613015484 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_800973_P_AP_01,
+        data:wifi_800973_P_AP_02,
+        data:wifi_CDSG-GM-AP11216 ;
+    vocab:nearestWifiDistanceMeters "97.1"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 3 ;
+    vocab:wifiCount200m 4 ;
+    schema:address "Calle Isla de Soto"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09005 ;
+    schema:geo data:geo_ws_node_3613015484 ;
+    schema:name "Azul Café"@es .
+
+data:workspace_node_3649527397 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_800728_S_AP_01,
+        data:wifi_800728_S_AP_02,
+        data:wifi_CDSG-CC-AP00787,
+        data:wifi_CDSG-CC-AP01358,
+        data:wifi_CDSG-CC-AP10192,
+        data:wifi_CDSG-CC-AP10200 ;
+    vocab:nearestWifiDistanceMeters "57.6"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 6 ;
+    vocab:wifiCount200m 9 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_3649527397 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_node_3657221917 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-IA-AP16051 ;
+    vocab:nearestWifiDistanceMeters "134.0"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 1 ;
+    vocab:wifiCount200m 2 ;
+    schema:address "Avenida Canal de Tezontle 1512"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09007 ;
+    schema:geo data:geo_ws_node_3657221917 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_node_3676904709 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP08021,
+        data:wifi_CDSG-CC-AP08028 ;
+    vocab:nearestWifiDistanceMeters "54.6"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 2 ;
+    vocab:wifiCount200m 12 ;
+    schema:address "Avenida Nuevo León"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_3676904709 ;
+    schema:name "Manduca"@es .
+
+data:workspace_node_3677657438 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP00782,
+        data:wifi_CDSG-CC-AP08036,
+        data:wifi_CDSG-CC-AP10156,
+        data:wifi_MC03931,
+        data:wifi_SITIO_PUBLICO_CORREDOR_MICHOACAN_AP_01,
+        data:wifi_SITIO_PUBLICO_CORREDOR_MICHOACAN_AP_02 ;
+    vocab:nearestWifiDistanceMeters "7.3"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 6 ;
+    vocab:wifiCount200m 10 ;
+    schema:address "Avenida Tamaulipas 61"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_3677657438 ;
+    schema:name "Juan Valdez Café"@es .
+
+data:workspace_node_3740432409 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-MH-AP03207,
+        data:wifi_MC09376 ;
+    vocab:nearestWifiDistanceMeters "84.8"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 2 ;
+    vocab:wifiCount200m 9 ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09016 ;
+    schema:geo data:geo_ws_node_3740432409 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_node_3777034201 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CO-AP03321,
+        data:wifi_CDSG-CO-AP06488,
+        data:wifi_MC02914,
+        data:wifi_MC03280,
+        data:wifi_MC03281,
+        data:wifi_STE_L7_014_AP_01,
+        data:wifi_STE_L7_061_AP_01 ;
+    vocab:nearestWifiDistanceMeters "70.4"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 7 ;
+    vocab:wifiCount200m 11 ;
+    schema:address "Avenida Miguel Ángel de Quevedo"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_node_3777034201 ;
+    schema:name "Café La Victoria"@es .
+
+data:workspace_node_3777061262 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CO-AP09014,
+        data:wifi_CDSG-CO-AP14367,
+        data:wifi_CDSG-CO-AP16930 ;
+    vocab:nearestWifiDistanceMeters "48.1"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 3 ;
+    vocab:wifiCount200m 5 ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_node_3777061262 ;
+    schema:name "BB & BB"@es .
+
+data:workspace_node_3954647606 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_801775_P_AP_01,
+        data:wifi_801775_P_AP_02,
+        data:wifi_CDSG-IA-AP00681 ;
+    vocab:nearestWifiDistanceMeters "14.0"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 3 ;
+    vocab:wifiCount200m 4 ;
+    schema:address "Ignacio Allende"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09007 ;
+    schema:geo data:geo_ws_node_3954647606 ;
+    schema:name "Caffe Larte"@es .
+
+data:workspace_node_4009126190 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP02313,
+        data:wifi_CDSG-CC-AP10229,
+        data:wifi_CDSG-CC-AP10234,
+        data:wifi_MC04126 ;
+    vocab:nearestWifiDistanceMeters "54.3"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 8 ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_4009126190 ;
+    schema:name "Jarocho"@es .
+
+data:workspace_node_4055689103 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP02868,
+        data:wifi_CDSG-BJ-AP14117 ;
+    vocab:nearestWifiDistanceMeters "23.8"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 2 ;
+    vocab:wifiCount200m 6 ;
+    schema:address "Pirineos 70"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_4055689103 ;
+    schema:name "Cafetopía"@es .
+
+data:workspace_node_4055689104 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_800423_P_AP_01,
+        data:wifi_800423_P_AP_02,
+        data:wifi_CDSG-BJ-AP02869,
+        data:wifi_CDSG-BJ-AP14113,
+        data:wifi_CDSG-BJ-AP14116 ;
+    vocab:nearestWifiDistanceMeters "44.5"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 5 ;
+    vocab:wifiCount200m 11 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_4055689104 ;
+    schema:name "El Callejón"@es .
+
+data:workspace_node_4101116891 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP00431,
+        data:wifi_CDSG-BJ-AP02867,
+        data:wifi_MC02232 ;
+    vocab:nearestWifiDistanceMeters "73.3"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 3 ;
+    vocab:wifiCount200m 9 ;
+    schema:address "Ajusco 81"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_4101116891 ;
+    schema:name "Café Moreno"@es .
+
+data:workspace_node_4103943390 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_800728_S_AP_01,
+        data:wifi_800728_S_AP_02,
+        data:wifi_CDSG-CC-AP01358,
+        data:wifi_CDSG-CC-AP02582,
+        data:wifi_CDSG-CC-AP07856,
+        data:wifi_CDSG-CC-AP10192 ;
+    vocab:nearestWifiDistanceMeters "43.5"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 6 ;
+    vocab:wifiCount200m 10 ;
+    schema:address "Calle Alfonso Reyes 232"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_4103943390 ;
+    schema:name "Chiquitito Café"@es ;
+    schema:url <http://www.chiquititocafe.com/> .
+
+data:workspace_node_4148047313 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_800508_P_AP_01,
+        data:wifi_800508_P_AP_02,
+        data:wifi_800539_P_AP_01,
+        data:wifi_800539_P_AP_02,
+        data:wifi_CDSG-CO-AP01072,
+        data:wifi_CDSG-CO-AP03283,
+        data:wifi_CDSG-CO-AP06492,
+        data:wifi_MC02658,
+        data:wifi_MC02677,
+        data:wifi_MC14210 ;
+    vocab:nearestWifiDistanceMeters "62.8"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 10 ;
+    vocab:wifiCount200m 14 ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_node_4148047313 ;
+    schema:name "El Mundo del Café"@es .
+
+data:workspace_node_4148050793 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_800539_P_AP_01,
+        data:wifi_800539_P_AP_02,
+        data:wifi_CDSG-CO-AP03281,
+        data:wifi_CDSG-CO-AP06492,
+        data:wifi_CDSG-CO-AP06566,
+        data:wifi_MC02672,
+        data:wifi_MC02677,
+        data:wifi_MC14210 ;
+    vocab:nearestWifiDistanceMeters "10.5"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 8 ;
+    vocab:wifiCount200m 12 ;
+    schema:address "Calle Centenario 33"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_node_4148050793 ;
+    schema:name "El Mundo del Café"@es .
+
+data:workspace_node_4190081121 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP05506,
+        data:wifi_Jose_Maria_Velasco_AP_01,
+        data:wifi_MC00280,
+        data:wifi_MC00289,
+        data:wifi_MC02259,
+        data:wifi_MC02266 ;
+    vocab:nearestWifiDistanceMeters "26.9"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 6 ;
+    vocab:wifiCount200m 9 ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_4190081121 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_node_4213001090 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP02579,
+        data:wifi_CDSG-CC-AP10191 ;
+    vocab:nearestWifiDistanceMeters "45.0"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 2 ;
+    vocab:wifiCount200m 12 ;
+    schema:address "Chilpancingo 7"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_4213001090 ;
+    schema:name "Aimeé Café"@es .
+
+data:workspace_node_4222791152 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP02902,
+        data:wifi_MC02068 ;
+    vocab:nearestWifiDistanceMeters "12.6"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 2 ;
+    vocab:wifiCount200m 6 ;
+    schema:address "Calle Texas 81"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_4222791152 ;
+    schema:name "Hey! Brew Bar"@es .
+
+data:workspace_node_4252006143 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP02810,
+        data:wifi_CDSG-BJ-AP02954,
+        data:wifi_Etiopia-Plaza_de_la_Transparencia_AP_01,
+        data:wifi_Etiopia-Plaza_de_la_Transparencia_AP_02,
+        data:wifi_Etiopia_AP_01,
+        data:wifi_MC02112,
+        data:wifi_MC02116 ;
+    vocab:nearestWifiDistanceMeters "35.4"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 7 ;
+    vocab:wifiCount200m 14 ;
+    schema:address "Avenida Diagonal San Antonio 1410"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_4252006143 ;
+    schema:name "Chapata Vive"@es .
+
+data:workspace_node_4252008096 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_800794_P_AP_01,
+        data:wifi_800794_P_AP_02,
+        data:wifi_CDSG-CC-AP02431,
+        data:wifi_CDSG-CC-AP02627,
+        data:wifi_CDSG-CC-AP02640,
+        data:wifi_CDSG-CC-AP10267,
+        data:wifi_MC07363 ;
+    vocab:nearestWifiDistanceMeters "35.6"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 7 ;
+    vocab:wifiCount200m 10 ;
+    schema:address "Calle Mérida 132"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_4252008096 ;
+    schema:name "Café De Raíz"@es .
+
+data:workspace_node_4268154254 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CO-AP00071,
+        data:wifi_MC03272,
+        data:wifi_PQE_XCTL_01_AP_01,
+        data:wifi_PQE_XCTL_03_AP_01 ;
+    vocab:nearestWifiDistanceMeters "25.5"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 6 ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_node_4268154254 ;
+    schema:name "Café San Diego"@es .
+
+data:workspace_node_4332340314 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-MH-AP07889,
+        data:wifi_CDSG-MH-AP13549,
+        data:wifi_Corredor_Masaryk_AP_01,
+        data:wifi_Corredor_Masaryk_AP_02,
+        data:wifi_Corredor_Masaryk_AP_03,
+        data:wifi_Corredor_Masaryk_AP_04,
+        data:wifi_Corredor_Masaryk_AP_05,
+        data:wifi_Corredor_Masaryk_AP_06,
+        data:wifi_Corredor_Masaryk_AP_07,
+        data:wifi_Corredor_Masaryk_AP_08,
+        data:wifi_Corredor_Masaryk_AP_09,
+        data:wifi_Corredor_Masaryk_AP_10,
+        data:wifi_Corredor_Masaryk_AP_11,
+        data:wifi_Corredor_Masaryk_AP_12,
+        data:wifi_Corredor_Masaryk_AP_13,
+        data:wifi_Corredor_Masaryk_AP_14,
+        data:wifi_Corredor_Masaryk_AP_15,
+        data:wifi_Corredor_Masaryk_AP_16,
+        data:wifi_Corredor_Masaryk_AP_17,
+        data:wifi_Corredor_Masaryk_AP_18,
+        data:wifi_Corredor_Masaryk_AP_19,
+        data:wifi_Corredor_Masaryk_AP_20,
+        data:wifi_Corredor_Masaryk_AP_21,
+        data:wifi_Corredor_Masaryk_AP_22,
+        data:wifi_Corredor_Masaryk_AP_23,
+        data:wifi_Corredor_Masaryk_AP_24,
+        data:wifi_Corredor_Masaryk_AP_25,
+        data:wifi_Corredor_Masaryk_AP_26,
+        data:wifi_Corredor_Masaryk_AP_27,
+        data:wifi_Corredor_Masaryk_AP_28,
+        data:wifi_Corredor_Masaryk_AP_29,
+        data:wifi_Corredor_Masaryk_AP_30,
+        data:wifi_Corredor_Masaryk_AP_31,
+        data:wifi_Corredor_Masaryk_AP_32,
+        data:wifi_Corredor_Masaryk_AP_33,
+        data:wifi_Corredor_Masaryk_AP_34,
+        data:wifi_Corredor_Masaryk_AP_35,
+        data:wifi_Corredor_Masaryk_AP_36,
+        data:wifi_Corredor_Masaryk_AP_37,
+        data:wifi_MC09739 ;
+    vocab:nearestWifiDistanceMeters "108.0"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 40 ;
+    vocab:wifiCount200m 43 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09016 ;
+    schema:geo data:geo_ws_node_4332340314 ;
+    schema:name "Le Pain Quotidien"@es .
+
+data:workspace_node_4337116290 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-MH-AP07924,
+        data:wifi_MC09765,
+        data:wifi_MC09766 ;
+    vocab:nearestWifiDistanceMeters "48.5"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 3 ;
+    vocab:wifiCount200m 5 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09016 ;
+    schema:geo data:geo_ws_node_4337116290 ;
+    schema:name "Cielito Querido Café Dos Patios"@es .
+
+data:workspace_node_4340195747 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CO-AP14482,
+        data:wifi_MC03349,
+        data:wifi_MC03352,
+        data:wifi_MC03355 ;
+    vocab:nearestWifiDistanceMeters "105.8"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 6 ;
+    schema:address "Aurora 1 Bis"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_node_4340195747 ;
+    schema:name "Café Ruta de la Seda"@es ;
+    schema:url <https://www.caferutadelaseda.com/> .
+
+data:workspace_node_4340248803 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_81_SP_CASA_DE_LA_CULTURA_JESUS_REYES_HEROLES_AP01,
+        data:wifi_81_SP_CASA_DE_LA_CULTURA_JESUS_REYES_HEROLES_AP02,
+        data:wifi_CDSG-CO-AP06503,
+        data:wifi_CDSG-CO-AP06565,
+        data:wifi_MC03349,
+        data:wifi_MC03354 ;
+    vocab:nearestWifiDistanceMeters "68.5"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 6 ;
+    vocab:wifiCount200m 8 ;
+    schema:address "Francisco Sosa 202"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_node_4340248803 ;
+    schema:name "Aurelia"@es .
+
+data:workspace_node_4348835091 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_MC02921 ;
+    vocab:nearestWifiDistanceMeters "22.4"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 1 ;
+    vocab:wifiCount200m 5 ;
+    schema:address "Higuera 40"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_node_4348835091 ;
+    schema:name "Café Avellaneda"@es .
+
+data:workspace_node_4400539790 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP07969,
+        data:wifi_MC02199 ;
+    vocab:nearestWifiDistanceMeters "35.3"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 2 ;
+    vocab:wifiCount200m 5 ;
+    schema:address "Bélgica 506"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_4400539790 ;
+    schema:name "Distinto Café"@es ;
+    schema:url <https://twitter.com/distintoC> .
+
+data:workspace_node_4440588590 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP02846,
+        data:wifi_MC02016,
+        data:wifi_MC02018,
+        data:wifi_MC02019,
+        data:wifi_MC02021,
+        data:wifi_MC02038,
+        data:wifi_PQUE_VENADOS_01_AP_01,
+        data:wifi_PQUE_VENADOS_01_AP_02 ;
+    vocab:nearestWifiDistanceMeters "42.4"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 8 ;
+    vocab:wifiCount200m 10 ;
+    schema:address "Calle Petén 680"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_4440588590 ;
+    schema:name "El Patio Café"@es .
+
+data:workspace_node_4454347791 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-TN-AP04042,
+        data:wifi_MC11574,
+        data:wifi_MC11583 ;
+    vocab:nearestWifiDistanceMeters "49.2"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 3 ;
+    vocab:wifiCount200m 12 ;
+    schema:address "Blv. Picacho Ajusco"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09012 ;
+    schema:geo data:geo_ws_node_4454347791 ;
+    schema:name "Cafetería Calle Qatro"@es .
+
+data:workspace_node_4470120166 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP00754,
+        data:wifi_CDSG-CC-AP10188,
+        data:wifi_MC04033,
+        data:wifi_MC04036,
+        data:wifi_MC04037,
+        data:wifi_Sonora_AP_01 ;
+    vocab:nearestWifiDistanceMeters "27.6"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 6 ;
+    vocab:wifiCount200m 16 ;
+    schema:address "Avenida Amsterdam 309"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_4470120166 ;
+    schema:name "Le Pain Quotidien"@es .
+
+data:workspace_node_4532801505 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-MH-AP03080,
+        data:wifi_MC09748,
+        data:wifi_MC09754,
+        data:wifi_MC09756 ;
+    vocab:nearestWifiDistanceMeters "20.0"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 7 ;
+    schema:address "Calle Galileo 38"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09016 ;
+    schema:geo data:geo_ws_node_4532801505 ;
+    schema:name "Chai"@es ;
+    schema:url <https://www.chai.com.mx/> .
+
+data:workspace_node_4606028197 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP02525,
+        data:wifi_CDSG-CC-AP02528,
+        data:wifi_CDSG-CC-AP02532 ;
+    vocab:nearestWifiDistanceMeters "114.8"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 3 ;
+    vocab:wifiCount200m 7 ;
+    schema:address "Calle Regina 24"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_4606028197 ;
+    schema:name "Café Regina"@es .
+
+data:workspace_node_4622762992 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP02992,
+        data:wifi_CDSG-BJ-AP14060,
+        data:wifi_MC01962,
+        data:wifi_MC02166,
+        data:wifi_MC09466,
+        data:wifi_PQUE_HUN_01_AP_01,
+        data:wifi_PQUE_HUN_01_AP_02,
+        data:wifi_PQUE_HUN_02_AP_01,
+        data:wifi_PQUE_HUN_02_AP_02,
+        data:wifi_PQUE_HUN_09_AP_01,
+        data:wifi_PQUE_HUN_09_AP_02 ;
+    vocab:nearestWifiDistanceMeters "42.7"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 11 ;
+    vocab:wifiCount200m 15 ;
+    schema:address "Avenida Porfirio Diaz 69A"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_4622762992 ;
+    schema:name "Village Café"@es .
+
+data:workspace_node_4629686381 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CA-AP13526,
+        data:wifi_MC03502,
+        data:wifi_MC09530,
+        data:wifi_MC12622 ;
+    vocab:nearestWifiDistanceMeters "110.7"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 5 ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09004 ;
+    schema:geo data:geo_ws_node_4629686381 ;
+    schema:name "Nugat"@es .
+
+data:workspace_node_4657810590 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_800737_P_AP_01,
+        data:wifi_800737_P_AP_02,
+        data:wifi_CDSG-CC-AP02338,
+        data:wifi_CDSG-CC-AP02624,
+        data:wifi_CDSG-CC-AP08046,
+        data:wifi_MC14095,
+        data:wifi_Sitio_publico-Parque_Espana_AP_07_18386-BMS-253,
+        data:wifi_Sitio_publico-Parque_Espana_AP_08_18386-BMS-254 ;
+    vocab:nearestWifiDistanceMeters "41.5"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 8 ;
+    vocab:wifiCount200m 11 ;
+    schema:address "Calle Atlixco 13"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_4657810590 ;
+    schema:name "Enhorabuena"@es .
+
+data:workspace_node_4701787576 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_800848_P_AP_01,
+        data:wifi_800848_P_AP_02,
+        data:wifi_CDSG-CC-AP02673,
+        data:wifi_CDSG-CC-AP02679,
+        data:wifi_CDSG-CC-AP05350,
+        data:wifi_CDSG-CC-AP06751,
+        data:wifi_CDSG-CC-AP07955,
+        data:wifi_CDSG-CC-AP07956,
+        data:wifi_MC03944,
+        data:wifi_MC14098 ;
+    vocab:nearestWifiDistanceMeters "70.8"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 10 ;
+    vocab:wifiCount200m 12 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_4701787576 ;
+    schema:name "Tierra Garat Café"@es .
+
+data:workspace_node_4750114402 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CO-AP03320,
+        data:wifi_MC03110 ;
+    vocab:nearestWifiDistanceMeters "59.6"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 2 ;
+    vocab:wifiCount200m 3 ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_node_4750114402 ;
+    schema:name "Punta del Cielo"@es .
+
+data:workspace_node_4825811221 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_Antropologia_AP_01,
+        data:wifi_CDSG-MH-AP03107 ;
+    vocab:nearestWifiDistanceMeters "49.0"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 2 ;
+    vocab:wifiCount200m 3 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09016 ;
+    schema:geo data:geo_ws_node_4825811221 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_node_484177105 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP05224,
+        data:wifi_CDSG-CC-AP10057,
+        data:wifi_CDSG-CC-AP10162,
+        data:wifi_MC09744,
+        data:wifi_MC14843 ;
+    vocab:nearestWifiDistanceMeters "39.9"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 5 ;
+    vocab:wifiCount200m 8 ;
+    schema:address "Calle Río Amazonas 62"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_484177105 ;
+    schema:name "Sal y Dulce Artesanos"@es .
+
+data:workspace_node_5018934406 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-AO-AP06341,
+        data:wifi_CDSG-AO-AP12472,
+        data:wifi_CDSG-AO-AP12605,
+        data:wifi_MC14771 ;
+    vocab:nearestWifiDistanceMeters "75.4"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 18 ;
+    schema:address "MANZANA 2 GRUPO 1 1"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09010 ;
+    schema:geo data:geo_ws_node_5018934406 ;
+    schema:name "CREPAS LA ESQUINITA"@es .
+
+data:workspace_node_5022838521 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP00137,
+        data:wifi_CDSG-CC-AP02650 ;
+    vocab:nearestWifiDistanceMeters "74.9"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 2 ;
+    vocab:wifiCount200m 4 ;
+    schema:address "Tepic 5A"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_5022838521 ;
+    schema:name "Dulce Romita"@es .
+
+data:workspace_node_5161034512 a vocab:CoworkingSpace ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP05404,
+        data:wifi_CDSG-CC-AP05410,
+        data:wifi_CDSG-CC-AP07937,
+        data:wifi_CDSG-CC-AP10306 ;
+    vocab:nearestWifiDistanceMeters "20.3"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 7 ;
+    schema:address "Plaza de la República 9"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_5161034512 ;
+    schema:name "Homework"@es ;
+    schema:url <https://homework.com.mx/> .
+
+data:workspace_node_5189141821 a vocab:CoworkingSpace ;
+    vocab:nearestWifiDistanceMeters "675.0"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 0 ;
+    vocab:wifiCount200m 0 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_node_5189141821 ;
+    schema:name "Talleres estudiantiles"@es .
+
+data:workspace_node_5193083423 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-TN-AP03649,
+        data:wifi_CDSG-TN-AP14912,
+        data:wifi_MC11270,
+        data:wifi_MC11382 ;
+    vocab:nearestWifiDistanceMeters "78.3"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 6 ;
+    schema:address "Boulevard Picacho Ajusco 557"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09012 ;
+    schema:geo data:geo_ws_node_5193083423 ;
+    schema:name "Starbucks"@es ;
+    schema:url <https://starbucks.com.mx> .
+
+data:workspace_node_5196890403 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-MC-AP00181 ;
+    vocab:nearestWifiDistanceMeters "147.9"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 1 ;
+    vocab:wifiCount200m 1 ;
+    schema:address "San Jeronimo 819"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09008 ;
+    schema:geo data:geo_ws_node_5196890403 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_node_5203619721 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CO-AP03407,
+        data:wifi_MC03252,
+        data:wifi_MC03257,
+        data:wifi_MC03266,
+        data:wifi_MC03337,
+        data:wifi_MC03338,
+        data:wifi_STE_L7_064_AP_01,
+        data:wifi_STE_L7_064_AP_02 ;
+    vocab:nearestWifiDistanceMeters "31.7"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 8 ;
+    vocab:wifiCount200m 12 ;
+    schema:address "Avenida Miguel Ángel de Quevedo 485c"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_node_5203619721 ;
+    schema:name "Marabunta café + libreria"@es ;
+    schema:url <http://www.facebook.com/marabuntacafe> .
+
+data:workspace_node_5365472668 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-MH-AP03067,
+        data:wifi_CDSG-MH-AP07335,
+        data:wifi_MC09558,
+        data:wifi_MC09565 ;
+    vocab:nearestWifiDistanceMeters "53.5"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 16 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09016 ;
+    schema:geo data:geo_ws_node_5365472668 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_node_5371748978 a vocab:CoworkingSpace ;
+    vocab:nearWifiPoint data:wifi_CDSG-VC-AP03829 ;
+    vocab:nearestWifiDistanceMeters "64.9"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 1 ;
+    vocab:wifiCount200m 1 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09017 ;
+    schema:geo data:geo_ws_node_5371748978 ;
+    schema:name "Call Center"@es .
+
+data:workspace_node_5438876722 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_800508_P_AP_01,
+        data:wifi_800508_P_AP_02,
+        data:wifi_800539_P_AP_01,
+        data:wifi_800539_P_AP_02,
+        data:wifi_CDSG-CO-AP03281,
+        data:wifi_CDSG-CO-AP03283,
+        data:wifi_CDSG-CO-AP06492,
+        data:wifi_CDSG-CO-AP06566,
+        data:wifi_MC02677,
+        data:wifi_MC14210 ;
+    vocab:nearestWifiDistanceMeters "53.8"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 10 ;
+    vocab:wifiCount200m 18 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_node_5438876722 ;
+    schema:name "Café del Barrio"@es .
+
+data:workspace_node_5494944435 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-MH-AP13521 ;
+    vocab:nearestWifiDistanceMeters "46.1"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 1 ;
+    vocab:wifiCount200m 3 ;
+    schema:address "Lago Zurich"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09016 ;
+    schema:geo data:geo_ws_node_5494944435 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_node_5618552421 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-AO-AP04385,
+        data:wifi_CDSG-AO-AP12575,
+        data:wifi_MC01165 ;
+    vocab:nearestWifiDistanceMeters "56.3"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 3 ;
+    vocab:wifiCount200m 4 ;
+    schema:address "Guillermo González Camarena 999"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09010 ;
+    schema:geo data:geo_ws_node_5618552421 ;
+    schema:name "The Basement Coffee"@es ;
+    schema:url <https://www.facebook.com/TheBasementCoffee/> .
+
+data:workspace_node_5635154421 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CO-AP14462,
+        data:wifi_CDSG-CO-AP14514,
+        data:wifi_CDSG-CO-AP14515 ;
+    vocab:nearestWifiDistanceMeters "73.1"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 3 ;
+    vocab:wifiCount200m 5 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_node_5635154421 ;
+    schema:name "Crescendo"@es .
+
+data:workspace_node_5873077053 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-VC-AP11911 ;
+    vocab:nearestWifiDistanceMeters "16.0"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 1 ;
+    vocab:wifiCount200m 5 ;
+    schema:address "Procuraduria General de Justicia"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09017 ;
+    schema:geo data:geo_ws_node_5873077053 ;
+    schema:name "Cafe de la Paz"@es .
+
+data:workspace_node_5912641388 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CO-AP07936,
+        data:wifi_CDSG-CO-AP14306,
+        data:wifi_MC02663,
+        data:wifi_MC02680,
+        data:wifi_MC02681 ;
+    vocab:nearestWifiDistanceMeters "91.6"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 5 ;
+    vocab:wifiCount200m 8 ;
+    schema:address "Calle Londres 361"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_node_5912641388 ;
+    schema:name "Tierra Garat"@es .
+
+data:workspace_node_6220140985 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP02622,
+        data:wifi_CDSG-CC-AP05374,
+        data:wifi_CDSG-CC-AP06641,
+        data:wifi_MC02956 ;
+    vocab:nearestWifiDistanceMeters "62.4"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 8 ;
+    schema:address "Cozumel 7"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_6220140985 ;
+    schema:name "Picorete Salivón"@es .
+
+data:workspace_node_6252122585 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP02200,
+        data:wifi_CDSG-CC-AP10255,
+        data:wifi_CDSG-CC-AP10258,
+        data:wifi_STE_L2_024_AP_01,
+        data:wifi_STE_L2_024_AP_02 ;
+    vocab:nearestWifiDistanceMeters "78.5"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 5 ;
+    vocab:wifiCount200m 14 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_6252122585 ;
+    schema:name "Paradigma"@es .
+
+data:workspace_node_6279065885 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_802091_P_AP_01,
+        data:wifi_802091_P_AP_02,
+        data:wifi_CDSG-MH-AP00861,
+        data:wifi_CDSG-MH-AP03185,
+        data:wifi_MC00670,
+        data:wifi_MC09462 ;
+    vocab:nearestWifiDistanceMeters "38.6"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 6 ;
+    vocab:wifiCount200m 13 ;
+    schema:address "Calle José Marti 38"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09016 ;
+    schema:geo data:geo_ws_node_6279065885 ;
+    schema:name "Anversa"@es ;
+    schema:url <https://www.sindelantal.mx/delivery/miguel-hidalgo-df/anversa-sucursal-tacubaya-escandon> .
+
+data:workspace_node_6281765686 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP02898,
+        data:wifi_CDSG-BJ-AP05492,
+        data:wifi_MC02064,
+        data:wifi_MC02077 ;
+    vocab:nearestWifiDistanceMeters "106.5"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 6 ;
+    schema:address "Calle Tennessee 39"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_6281765686 ;
+    schema:name "Demente Café"@es .
+
+data:workspace_node_6366212785 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP02602,
+        data:wifi_CDSG-CC-AP02636,
+        data:wifi_CDSG-CC-AP10255,
+        data:wifi_PILARES-SEDUVI_ROMA_NORTE__AP_01_18386-BMS-108,
+        data:wifi_PILARES-SEDUVI_ROMA_NORTE__AP_02_18386-BMS-109,
+        data:wifi_PILARES-SEDUVI_ROMA_NORTE__AP_03_18386-BMS-110,
+        data:wifi_STE_L2_023_AP_01,
+        data:wifi_STE_L2_023_AP_02,
+        data:wifi_STE_L2_024_AP_01,
+        data:wifi_STE_L2_024_AP_02,
+        data:wifi_STE_L2_034_AP_01,
+        data:wifi_STE_L2_034_AP_02 ;
+    vocab:nearestWifiDistanceMeters "2.7"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 12 ;
+    vocab:wifiCount200m 18 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_6366212785 ;
+    schema:name "Baveno"@es .
+
+data:workspace_node_6983205251 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP02290,
+        data:wifi_CDSG-CC-AP02358,
+        data:wifi_CDSG-CC-AP07818,
+        data:wifi_CDSG-CC-AP07819,
+        data:wifi_PILARES-ZONA_ROSA_AP_01_18386-BMS-097 ;
+    vocab:nearestWifiDistanceMeters "25.0"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 5 ;
+    vocab:wifiCount200m 10 ;
+    schema:address "Calle Tacuba"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_6983205251 ;
+    schema:name "Maison Kayser"@es .
+
+data:workspace_node_7070336785 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP00322,
+        data:wifi_CDSG-CC-AP07764,
+        data:wifi_CDSG-CC-AP09121,
+        data:wifi_CDSG-CC-AP10197,
+        data:wifi_MC04043,
+        data:wifi_STE_L2_027_AP_01,
+        data:wifi_STE_L2_027_AP_02 ;
+    vocab:nearestWifiDistanceMeters "35.5"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 7 ;
+    vocab:wifiCount200m 9 ;
+    schema:address "Avenida Amsterdam 67"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_7070336785 ;
+    schema:name "Quentin"@es .
+
+data:workspace_node_7364557911 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CA-AP05894 ;
+    vocab:nearestWifiDistanceMeters "110.7"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 1 ;
+    vocab:wifiCount200m 1 ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09004 ;
+    schema:geo data:geo_ws_node_7364557911 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_node_8406305035 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_800867_P_AP_01,
+        data:wifi_800867_P_AP_02,
+        data:wifi_CDSG-CC-AP01359,
+        data:wifi_CDSG-CC-AP02592,
+        data:wifi_CDSG-CC-AP02620,
+        data:wifi_MC04186,
+        data:wifi_MC07844 ;
+    vocab:nearestWifiDistanceMeters "43.3"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 7 ;
+    vocab:wifiCount200m 10 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_8406305035 ;
+    schema:name "Gran Cibeles Cafe"@es .
+
+data:workspace_node_8603455242 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_STA_MA_AZTAHUACAN_PBLO_-01 ;
+    vocab:nearestWifiDistanceMeters "47.1"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 1 ;
+    vocab:wifiCount200m 4 ;
+    schema:address "5 de Mayo;Calle 5 de Mayo 14"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09007 ;
+    schema:geo data:geo_ws_node_8603455242 ;
+    schema:name "Cafeteria Mary"@es .
+
+data:workspace_node_8685657239 a vocab:WifiCafe ;
+    vocab:nearestWifiDistanceMeters "412.2"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 0 ;
+    vocab:wifiCount200m 0 ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09016 ;
+    schema:geo data:geo_ws_node_8685657239 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_node_8843433651 a vocab:WifiCafe ;
+    vocab:nearestWifiDistanceMeters "230.3"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 0 ;
+    vocab:wifiCount200m 0 ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09010 ;
+    schema:geo data:geo_ws_node_8843433651 ;
+    schema:name "Cocoa"@es .
+
+data:workspace_node_8843502571 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_800399_S_AP_01,
+        data:wifi_800399_S_AP_02,
+        data:wifi_CDSG-BJ-AP01296,
+        data:wifi_CDSG-BJ-AP02952,
+        data:wifi_CDSG-BJ-AP06224,
+        data:wifi_CDSG-BJ-AP14022,
+        data:wifi_MC14798 ;
+    vocab:nearestWifiDistanceMeters "20.8"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 7 ;
+    vocab:wifiCount200m 10 ;
+    schema:address "Miravalle 932"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_8843502571 ;
+    schema:name "Espressino"@es ;
+    schema:url <https://espressinocoffee.com/> .
+
+data:workspace_node_8952630421 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP06477,
+        data:wifi_CDSG-BJ-AP14120,
+        data:wifi_CDSG-BJ-AP14266,
+        data:wifi_MC04767 ;
+    vocab:nearestWifiDistanceMeters "57.4"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 5 ;
+    schema:address "818"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_node_8952630421 ;
+    schema:name "Coff & Breiq"@es .
+
+data:workspace_node_9029813924 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP00792,
+        data:wifi_CDSG-CC-AP07767,
+        data:wifi_CDSG-CC-AP10193,
+        data:wifi_MC04055 ;
+    vocab:nearestWifiDistanceMeters "100.2"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 7 ;
+    schema:address "Calle Atlixco 168"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_9029813924 ;
+    schema:name "EMIR CONDESA"@es ;
+    schema:url <https://www.emircafe.mx/> .
+
+data:workspace_node_9180716519 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP10203,
+        data:wifi_MC03924,
+        data:wifi_MC04050,
+        data:wifi_MC04051,
+        data:wifi_MC04053,
+        data:wifi_MC04058 ;
+    vocab:nearestWifiDistanceMeters "17.0"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 6 ;
+    vocab:wifiCount200m 10 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_9180716519 ;
+    schema:name "Lunarena Turkish coffee"@es .
+
+data:workspace_node_9220123617 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP00137,
+        data:wifi_CDSG-CC-AP02650 ;
+    vocab:nearestWifiDistanceMeters "127.2"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 2 ;
+    vocab:wifiCount200m 5 ;
+    schema:address "Calle Tonalá 313"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_9220123617 ;
+    schema:name "Brown caffeine lab"@es .
+
+data:workspace_node_9222028142 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_1734_INVI_AP_01,
+        data:wifi_CDSG-CC-AP02388,
+        data:wifi_CDSG-CC-AP02402,
+        data:wifi_CDSG-CC-AP05389,
+        data:wifi_MC04238 ;
+    vocab:nearestWifiDistanceMeters "63.8"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 5 ;
+    vocab:wifiCount200m 7 ;
+    schema:address "Calle Manuel María Contreras 10"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_9222028142 ;
+    schema:name "VD Cafetería"@es .
+
+data:workspace_node_9251312117 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP07765,
+        data:wifi_CDSG-CC-AP09121,
+        data:wifi_CDSG-CC-AP10187,
+        data:wifi_CDSG-CC-AP10197,
+        data:wifi_MC04033,
+        data:wifi_MC04043 ;
+    vocab:nearestWifiDistanceMeters "20.8"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 6 ;
+    vocab:wifiCount200m 9 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_9251312117 ;
+    schema:name "Santo domingo"@es .
+
+data:workspace_node_9464711727 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_622_PROSOC_AP_01,
+        data:wifi_622_PROSOC_AP_02,
+        data:wifi_MC03302,
+        data:wifi_MC03308,
+        data:wifi_STE_L7_027_AP_01,
+        data:wifi_STE_L7_027_AP_02,
+        data:wifi_STE_L7_051_AP_01 ;
+    vocab:nearestWifiDistanceMeters "76.7"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 7 ;
+    vocab:wifiCount200m 16 ;
+    schema:address "Calzada Taxqueña 1832-B"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_node_9464711727 ;
+    schema:name "Cafeleería"@es ;
+    schema:url <https://cafeleeria.org> .
+
+data:workspace_node_9582856819 a vocab:CoworkingSpace ;
+    vocab:nearWifiPoint data:wifi_Alvaro_Obregon_AP_01,
+        data:wifi_Alvaro_Obregon_AP_02,
+        data:wifi_CDSG-CC-AP01357,
+        data:wifi_CDSG-CC-AP02393,
+        data:wifi_CDSG-CC-AP10259,
+        data:wifi_MC04193,
+        data:wifi_MC04198,
+        data:wifi_MC04199,
+        data:wifi_MC06953,
+        data:wifi_MC07840,
+        data:wifi_STE_L2_026_AP_01,
+        data:wifi_STE_L2_026_AP_02 ;
+    vocab:nearestWifiDistanceMeters "44.3"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 12 ;
+    vocab:wifiCount200m 18 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_9582856819 ;
+    schema:name "Impact Hub"@es ;
+    schema:url <https://mexicocity.impacthub.net/> .
+
+data:workspace_node_9630394644 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-MH-AP03106,
+        data:wifi_MC09482,
+        data:wifi_MC09487,
+        data:wifi_MC09740 ;
+    vocab:nearestWifiDistanceMeters "57.0"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 8 ;
+    schema:address "Calle Lago Tangañica 75"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09016 ;
+    schema:geo data:geo_ws_node_9630394644 ;
+    schema:name "Signora Mariola"@es ;
+    schema:url <https://www.facebook.com/signoramariola> .
+
+data:workspace_node_9945775718 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_800870_P_AP_01,
+        data:wifi_800870_P_AP_02,
+        data:wifi_CDSG-CC-AP05390,
+        data:wifi_CDSG-CC-AP05398,
+        data:wifi_CDSG-CC-AP10571,
+        data:wifi_MC04240,
+        data:wifi_MC14001 ;
+    vocab:nearestWifiDistanceMeters "58.3"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 7 ;
+    vocab:wifiCount200m 8 ;
+    schema:address "Calle Miguel E. Schultz 26C"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_node_9945775718 ;
+    schema:name "Dr Cycle Café Taller"@es .
+
+data:workspace_node_9977106390 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CA-AP05860 ;
+    vocab:nearestWifiDistanceMeters "45.7"^^xsd:float ;
+    vocab:osmGeometryType "node"^^xsd:string ;
+    vocab:wifiCount150m 1 ;
+    vocab:wifiCount200m 3 ;
+    schema:address "Avenida Paseo Bosque de la Reforma 1433"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09004 ;
+    schema:geo data:geo_ws_node_9977106390 ;
+    schema:name "Cinnabon La Noria"@es .
+
+data:workspace_way_1373541319 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CO-AP14482 ;
+    vocab:nearestWifiDistanceMeters "40.3"^^xsd:float ;
+    vocab:osmGeometryType "way"^^xsd:string ;
+    vocab:wifiCount150m 1 ;
+    vocab:wifiCount200m 6 ;
+    schema:address "Venustiano Carranza 267"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_way_1373541319 ;
+    schema:name "El Olvidado"@es .
+
+data:workspace_way_1373906241 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_800539_P_AP_01,
+        data:wifi_800539_P_AP_02,
+        data:wifi_CDSG-CO-AP03281,
+        data:wifi_CDSG-CO-AP03291,
+        data:wifi_CDSG-CO-AP03302,
+        data:wifi_CDSG-CO-AP06566,
+        data:wifi_MC02677 ;
+    vocab:nearestWifiDistanceMeters "76.6"^^xsd:float ;
+    vocab:osmGeometryType "way"^^xsd:string ;
+    vocab:wifiCount150m 7 ;
+    vocab:wifiCount200m 8 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_way_1373906241 ;
+    schema:name "Café Negro"@es .
+
+data:workspace_way_1421029628 a vocab:CoworkingSpace ;
+    vocab:nearWifiPoint data:wifi_CDSG-CC-AP06714,
+        data:wifi_CDSG-CC-AP07943,
+        data:wifi_CDSG-CC-AP07954,
+        data:wifi_CDSG-CC-AP08039,
+        data:wifi_MC03925,
+        data:wifi_MC03929,
+        data:wifi_MC04988 ;
+    vocab:nearestWifiDistanceMeters "74.7"^^xsd:float ;
+    vocab:osmGeometryType "way"^^xsd:string ;
+    vocab:wifiCount150m 7 ;
+    vocab:wifiCount200m 9 ;
+    schema:address "Calle Zamora 187"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_way_1421029628 ;
+    schema:name "Centraal"@es ;
+    schema:url <https://www.centraal.com> .
+
+data:workspace_way_1421204586 a vocab:CoworkingSpace ;
+    vocab:nearWifiPoint data:wifi_800755_P_AP_01,
+        data:wifi_800755_P_AP_02,
+        data:wifi_800912_S_AP_01,
+        data:wifi_800912_S_AP_02,
+        data:wifi_CDSG-CC-AP01355,
+        data:wifi_CDSG-CC-AP06202,
+        data:wifi_CDSG-CC-AP10060,
+        data:wifi_MC08028 ;
+    vocab:nearestWifiDistanceMeters "47.3"^^xsd:float ;
+    vocab:osmGeometryType "way"^^xsd:string ;
+    vocab:wifiCount150m 8 ;
+    vocab:wifiCount200m 14 ;
+    schema:address "Calle Colima 158"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09015 ;
+    schema:geo data:geo_ws_way_1421204586 ;
+    schema:name "Cubic Idea Co-working"@es ;
+    schema:url <https://cubicidea.mx/> .
+
+data:workspace_way_245762120 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-CO-AP03465,
+        data:wifi_MC03015,
+        data:wifi_MC03325 ;
+    vocab:nearestWifiDistanceMeters "43.7"^^xsd:float ;
+    vocab:osmGeometryType "way"^^xsd:string ;
+    vocab:wifiCount150m 3 ;
+    vocab:wifiCount200m 7 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_way_245762120 ;
+    schema:name "Café Literario"@es .
+
+data:workspace_way_30910897 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-AO-AP07934,
+        data:wifi_CDSG-AO-AP07987,
+        data:wifi_CDSG-AO-AP12402,
+        data:wifi_Francia_AP_01,
+        data:wifi_MC00231,
+        data:wifi_MC00327,
+        data:wifi_MC14941 ;
+    vocab:nearestWifiDistanceMeters "18.6"^^xsd:float ;
+    vocab:osmGeometryType "way"^^xsd:string ;
+    vocab:wifiCount150m 7 ;
+    vocab:wifiCount200m 10 ;
+    schema:address "Avenida Insurgentes Sur 1743"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09010 ;
+    schema:geo data:geo_ws_way_30910897 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_way_412867348 a vocab:WifiCafe ;
+    vocab:nearestWifiDistanceMeters "168.0"^^xsd:float ;
+    vocab:osmGeometryType "way"^^xsd:string ;
+    vocab:wifiCount150m 0 ;
+    vocab:wifiCount200m 2 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09008 ;
+    schema:geo data:geo_ws_way_412867348 ;
+    schema:name "Del Rancho al Castillo"@es .
+
+data:workspace_way_526137961 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_471_PROSOC_AP_01,
+        data:wifi_471_PROSOC_AP_02,
+        data:wifi_5060_PROSOC_AP_01,
+        data:wifi_5060_PROSOC_AP_02,
+        data:wifi_CDSG-BJ-AP02709,
+        data:wifi_CDSG-BJ-AP02777,
+        data:wifi_CDSG-BJ-AP02804,
+        data:wifi_CDSG-BJ-AP02805,
+        data:wifi_CDSG-BJ-AP14247,
+        data:wifi_CDSG-BJ-AP14250,
+        data:wifi_MC01812 ;
+    vocab:nearestWifiDistanceMeters "19.0"^^xsd:float ;
+    vocab:osmGeometryType "way"^^xsd:string ;
+    vocab:wifiCount150m 11 ;
+    vocab:wifiCount200m 17 ;
+    schema:address "Calle Petén 133"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_way_526137961 ;
+    schema:name "La Dosis Tostaduría, expendio de café y cafetería"@es .
+
+data:workspace_way_526360839 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_800459_P_AP_01,
+        data:wifi_800459_P_AP_02,
+        data:wifi_CDSG-BJ-AP00433,
+        data:wifi_CDSG-BJ-AP14124,
+        data:wifi_MC00599 ;
+    vocab:nearestWifiDistanceMeters "54.0"^^xsd:float ;
+    vocab:osmGeometryType "way"^^xsd:string ;
+    vocab:wifiCount150m 5 ;
+    vocab:wifiCount200m 10 ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_way_526360839 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_way_526466466 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP02789 ;
+    vocab:nearestWifiDistanceMeters "68.8"^^xsd:float ;
+    vocab:osmGeometryType "way"^^xsd:string ;
+    vocab:wifiCount150m 1 ;
+    vocab:wifiCount200m 6 ;
+    schema:address "Calle Nicolás San Juan 570"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_way_526466466 ;
+    schema:name "La Trigueña - Pan para todos"@es .
+
+data:workspace_way_527637680 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_283_INVI_AP_01,
+        data:wifi_283_INVI_AP_02,
+        data:wifi_3067_PROSOC_AP_01,
+        data:wifi_3067_PROSOC_AP_02,
+        data:wifi_3068_PROSOC_AP_01,
+        data:wifi_3068_PROSOC_AP_02,
+        data:wifi_3516_PROSOC_AP_01,
+        data:wifi_3516_PROSOC_AP_02,
+        data:wifi_3553_PROSOC_AP_01,
+        data:wifi_3553_PROSOC_AP_02,
+        data:wifi_387_INVI_AP_01,
+        data:wifi_CDSG-MH-AP03169,
+        data:wifi_CDSG-MH-AP13628,
+        data:wifi_CDSG-MH-AP13763,
+        data:wifi_CDSG-MH-AP13841,
+        data:wifi_MC05458,
+        data:wifi_MC09761,
+        data:wifi_MC14886 ;
+    vocab:nearestWifiDistanceMeters "52.9"^^xsd:float ;
+    vocab:osmGeometryType "way"^^xsd:string ;
+    vocab:wifiCount150m 18 ;
+    vocab:wifiCount200m 26 ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09016 ;
+    schema:geo data:geo_ws_way_527637680 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_way_536477943 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_802043_P_AP_01,
+        data:wifi_802043_P_AP_02,
+        data:wifi_CDSG-MC-AP00180,
+        data:wifi_MC09230 ;
+    vocab:nearestWifiDistanceMeters "36.2"^^xsd:float ;
+    vocab:osmGeometryType "way"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 4 ;
+    schema:address "Periférico Sur"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09008 ;
+    schema:geo data:geo_ws_way_536477943 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_way_54580360 a vocab:WifiCafe ;
+    vocab:nearestWifiDistanceMeters "299.1"^^xsd:float ;
+    vocab:osmGeometryType "way"^^xsd:string ;
+    vocab:wifiCount150m 0 ;
+    vocab:wifiCount200m 0 ;
+    schema:address "Calzada del Hueso 1100"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_way_54580360 ;
+    schema:name "Cafetería de la UAM Xochimilco"@es .
+
+data:workspace_way_554780516 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-IA-AP15668,
+        data:wifi_CDSG-IA-AP15769,
+        data:wifi_CDSG-IA-AP15772 ;
+    vocab:nearestWifiDistanceMeters "93.5"^^xsd:float ;
+    vocab:osmGeometryType "way"^^xsd:string ;
+    vocab:wifiCount150m 3 ;
+    vocab:wifiCount200m 6 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09007 ;
+    schema:geo data:geo_ws_way_554780516 ;
+    schema:name "Lavalux"@es .
+
+data:workspace_way_556915529 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_352_INVI_AP_01,
+        data:wifi_CDSG-VC-AP12008,
+        data:wifi_CDSG-VC-AP12347 ;
+    vocab:nearestWifiDistanceMeters "44.2"^^xsd:float ;
+    vocab:osmGeometryType "way"^^xsd:string ;
+    vocab:wifiCount150m 3 ;
+    vocab:wifiCount200m 8 ;
+    schema:address "Calle 23"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09017 ;
+    schema:geo data:geo_ws_way_556915529 ;
+    schema:name "Cafe Con Leche"@es .
+
+data:workspace_way_608461425 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-VC-AP01593,
+        data:wifi_CDSG-VC-AP11936,
+        data:wifi_CDSG-VC-AP12143 ;
+    vocab:nearestWifiDistanceMeters "25.4"^^xsd:float ;
+    vocab:osmGeometryType "way"^^xsd:string ;
+    vocab:wifiCount150m 3 ;
+    vocab:wifiCount200m 6 ;
+    schema:address "Fray Servando Teresa de Mier 964"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09017 ;
+    schema:geo data:geo_ws_way_608461425 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_way_671951762 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP14096,
+        data:wifi_MC02171,
+        data:wifi_MC04480,
+        data:wifi_MC04497,
+        data:wifi_PILARES-DEPORTIVO_ARNAIZ_AP_01,
+        data:wifi_PILARES-DEPORTIVO_ARNAIZ_AP_02,
+        data:wifi_PILARES-DEPORTIVO_ARNAIZ_AP_03,
+        data:wifi_PILARES-DEPORTIVO_ARNAIZ_AP_04,
+        data:wifi_PILARES-DEPORTIVO_ARNAIZ_AP_06 ;
+    vocab:nearestWifiDistanceMeters "37.0"^^xsd:float ;
+    vocab:osmGeometryType "way"^^xsd:string ;
+    vocab:wifiCount150m 9 ;
+    vocab:wifiCount200m 14 ;
+    schema:address "Avenida Revolución 702"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_way_671951762 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_way_719957490 a vocab:WifiCafe ;
+    vocab:nearestWifiDistanceMeters "386.3"^^xsd:float ;
+    vocab:osmGeometryType "way"^^xsd:string ;
+    vocab:wifiCount150m 0 ;
+    vocab:wifiCount200m 0 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09004 ;
+    schema:geo data:geo_ws_way_719957490 ;
+    schema:name "Starbucks"@es .
+
+data:workspace_way_787999878 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_92_SP_FARO_MILPA_ALTA_AP01,
+        data:wifi_92_SP_FARO_MILPA_ALTA_AP02,
+        data:wifi_92_SP_FARO_MILPA_ALTA_AP03,
+        data:wifi_BIBL_FARO_MILPA_ALTA_01_AP_01,
+        data:wifi_CDSG-MA-AP01711,
+        data:wifi_CDSG-MA-AP16360,
+        data:wifi_FARO_TECOMITL_01_AP_01 ;
+    vocab:nearestWifiDistanceMeters "71.5"^^xsd:float ;
+    vocab:osmGeometryType "way"^^xsd:string ;
+    vocab:wifiCount150m 7 ;
+    vocab:wifiCount200m 8 ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09009 ;
+    schema:geo data:geo_ws_way_787999878 ;
+    schema:name "Maria Dolores Cafe"@es .
+
+data:workspace_way_790589543 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-MA-AP01373,
+        data:wifi_CDSG-MA-AP16424 ;
+    vocab:nearestWifiDistanceMeters "30.1"^^xsd:float ;
+    vocab:osmGeometryType "way"^^xsd:string ;
+    vocab:wifiCount150m 2 ;
+    vocab:wifiCount200m 3 ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09009 ;
+    schema:geo data:geo_ws_way_790589543 ;
+    schema:name "Cafeteria el Unicornio"@es .
+
+data:workspace_way_919752027 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_CDSG-BJ-AP02760,
+        data:wifi_MC02334,
+        data:wifi_MC02339,
+        data:wifi_MC02341 ;
+    vocab:nearestWifiDistanceMeters "84.5"^^xsd:float ;
+    vocab:osmGeometryType "way"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 6 ;
+    schema:address "Calle Fresas 59"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_wlan ;
+    schema:containedInPlace data:borough_09014 ;
+    schema:geo data:geo_ws_way_919752027 ;
+    schema:name "La Caravana - Juegos de Mesa"@es ;
+    schema:url <https://www.facebook.com/LaCaravanaJuegosCDMX/> .
+
+data:workspace_way_927367051 a vocab:WifiCafe ;
+    vocab:nearWifiPoint data:wifi_5067_PROSOC_AP_01,
+        data:wifi_5067_PROSOC_AP_02,
+        data:wifi_CDSG-CO-AP03427,
+        data:wifi_CDSG-CO-AP14633 ;
+    vocab:nearestWifiDistanceMeters "42.9"^^xsd:float ;
+    vocab:osmGeometryType "way"^^xsd:string ;
+    vocab:wifiCount150m 4 ;
+    vocab:wifiCount200m 8 ;
+    schema:address "Avenida Escuinapa"^^xsd:string ;
+    schema:amenityFeature data:feature_internet_yes ;
+    schema:containedInPlace data:borough_09003 ;
+    schema:geo data:geo_ws_way_927367051 ;
+    schema:name "Carabina 30-30"@es .
+
+data:geo_ws_node_10602350589 a schema:GeoCoordinates ;
+    schema:latitude "19.3485688"^^xsd:float ;
+    schema:longitude "-99.1631964"^^xsd:float .
+
+data:geo_ws_node_10783310905 a schema:GeoCoordinates ;
+    schema:latitude "19.4244757"^^xsd:float ;
+    schema:longitude "-99.1694611"^^xsd:float .
+
+data:geo_ws_node_11006453105 a schema:GeoCoordinates ;
+    schema:latitude "19.3605596"^^xsd:float ;
+    schema:longitude "-99.2912764"^^xsd:float .
+
+data:geo_ws_node_11023984640 a schema:GeoCoordinates ;
+    schema:latitude "19.4374475"^^xsd:float ;
+    schema:longitude "-99.1583629"^^xsd:float .
+
+data:geo_ws_node_11196610637 a schema:GeoCoordinates ;
+    schema:latitude "19.4282896"^^xsd:float ;
+    schema:longitude "-99.1925629"^^xsd:float .
+
+data:geo_ws_node_11247032637 a schema:GeoCoordinates ;
+    schema:latitude "19.4409104"^^xsd:float ;
+    schema:longitude "-99.1935627"^^xsd:float .
+
+data:geo_ws_node_11261679337 a schema:GeoCoordinates ;
+    schema:latitude "19.4333068"^^xsd:float ;
+    schema:longitude "-99.1611855"^^xsd:float .
+
+data:geo_ws_node_11458373394 a schema:GeoCoordinates ;
+    schema:latitude "19.4248913"^^xsd:float ;
+    schema:longitude "-99.1608592"^^xsd:float .
+
+data:geo_ws_node_11477223808 a schema:GeoCoordinates ;
+    schema:latitude "19.428277"^^xsd:float ;
+    schema:longitude "-99.1552597"^^xsd:float .
+
+data:geo_ws_node_11495590046 a schema:GeoCoordinates ;
+    schema:latitude "19.4267605"^^xsd:float ;
+    schema:longitude "-99.1592153"^^xsd:float .
+
+data:geo_ws_node_11509178869 a schema:GeoCoordinates ;
+    schema:latitude "19.4196005"^^xsd:float ;
+    schema:longitude "-99.1721109"^^xsd:float .
+
+data:geo_ws_node_11643161930 a schema:GeoCoordinates ;
+    schema:latitude "19.406568"^^xsd:float ;
+    schema:longitude "-99.1870076"^^xsd:float .
+
+data:geo_ws_node_11757237430 a schema:GeoCoordinates ;
+    schema:latitude "19.4354728"^^xsd:float ;
+    schema:longitude "-99.1305206"^^xsd:float .
+
+data:geo_ws_node_11892538328 a schema:GeoCoordinates ;
+    schema:latitude "19.3984346"^^xsd:float ;
+    schema:longitude "-99.1512986"^^xsd:float .
+
+data:geo_ws_node_12290971701 a schema:GeoCoordinates ;
+    schema:latitude "19.4624475"^^xsd:float ;
+    schema:longitude "-99.1189056"^^xsd:float .
+
+data:geo_ws_node_12437623201 a schema:GeoCoordinates ;
+    schema:latitude "19.4276895"^^xsd:float ;
+    schema:longitude "-99.1684403"^^xsd:float .
+
+data:geo_ws_node_12578248280 a schema:GeoCoordinates ;
+    schema:latitude "19.3719579"^^xsd:float ;
+    schema:longitude "-99.1741654"^^xsd:float .
+
+data:geo_ws_node_12578267441 a schema:GeoCoordinates ;
+    schema:latitude "19.3704504"^^xsd:float ;
+    schema:longitude "-99.1745315"^^xsd:float .
+
+data:geo_ws_node_12599925131 a schema:GeoCoordinates ;
+    schema:latitude "19.372639"^^xsd:float ;
+    schema:longitude "-99.1728341"^^xsd:float .
+
+data:geo_ws_node_12637909798 a schema:GeoCoordinates ;
+    schema:latitude "19.3639744"^^xsd:float ;
+    schema:longitude "-99.1818264"^^xsd:float .
+
+data:geo_ws_node_12763263101 a schema:GeoCoordinates ;
+    schema:latitude "19.4288169"^^xsd:float ;
+    schema:longitude "-99.1715836"^^xsd:float .
+
+data:geo_ws_node_12974814203 a schema:GeoCoordinates ;
+    schema:latitude "19.3510273"^^xsd:float ;
+    schema:longitude "-99.1718787"^^xsd:float .
+
+data:geo_ws_node_13060122803 a schema:GeoCoordinates ;
+    schema:latitude "19.4307591"^^xsd:float ;
+    schema:longitude "-99.1919671"^^xsd:float .
+
+data:geo_ws_node_13113062154 a schema:GeoCoordinates ;
+    schema:latitude "19.4347161"^^xsd:float ;
+    schema:longitude "-99.1873621"^^xsd:float .
+
+data:geo_ws_node_13158293801 a schema:GeoCoordinates ;
+    schema:latitude "19.2997759"^^xsd:float ;
+    schema:longitude "-99.1093109"^^xsd:float .
+
+data:geo_ws_node_13270698501 a schema:GeoCoordinates ;
+    schema:latitude "19.3914452"^^xsd:float ;
+    schema:longitude "-99.177126"^^xsd:float .
+
+data:geo_ws_node_13724006278 a schema:GeoCoordinates ;
+    schema:latitude "19.4254161"^^xsd:float ;
+    schema:longitude "-99.1860893"^^xsd:float .
+
+data:geo_ws_node_14029082902 a schema:GeoCoordinates ;
+    schema:latitude "19.4331189"^^xsd:float ;
+    schema:longitude "-99.1496361"^^xsd:float .
+
+data:geo_ws_node_14118080594 a schema:GeoCoordinates ;
+    schema:latitude "19.3648318"^^xsd:float ;
+    schema:longitude "-99.2655422"^^xsd:float .
+
+data:geo_ws_node_1412301629 a schema:GeoCoordinates ;
+    schema:latitude "19.3322765"^^xsd:float ;
+    schema:longitude "-99.1831899"^^xsd:float .
+
+data:geo_ws_node_14135933102 a schema:GeoCoordinates ;
+    schema:latitude "19.4332421"^^xsd:float ;
+    schema:longitude "-99.1508179"^^xsd:float .
+
+data:geo_ws_node_14173730669 a schema:GeoCoordinates ;
+    schema:latitude "19.3911862"^^xsd:float ;
+    schema:longitude "-99.1503301"^^xsd:float .
+
+data:geo_ws_node_14329353001 a schema:GeoCoordinates ;
+    schema:latitude "19.3971596"^^xsd:float ;
+    schema:longitude "-99.1537258"^^xsd:float .
+
+data:geo_ws_node_14331170401 a schema:GeoCoordinates ;
+    schema:latitude "19.3657832"^^xsd:float ;
+    schema:longitude "-99.1757488"^^xsd:float .
+
+data:geo_ws_node_14427240101 a schema:GeoCoordinates ;
+    schema:latitude "19.4192084"^^xsd:float ;
+    schema:longitude "-99.1623484"^^xsd:float .
+
+data:geo_ws_node_1677312827 a schema:GeoCoordinates ;
+    schema:latitude "19.4775846"^^xsd:float ;
+    schema:longitude "-99.1246886"^^xsd:float .
+
+data:geo_ws_node_2133330367 a schema:GeoCoordinates ;
+    schema:latitude "19.4131627"^^xsd:float ;
+    schema:longitude "-99.1673216"^^xsd:float .
+
+data:geo_ws_node_2133330372 a schema:GeoCoordinates ;
+    schema:latitude "19.4166886"^^xsd:float ;
+    schema:longitude "-99.159676"^^xsd:float .
+
+data:geo_ws_node_2133330373 a schema:GeoCoordinates ;
+    schema:latitude "19.4247758"^^xsd:float ;
+    schema:longitude "-99.156165"^^xsd:float .
+
+data:geo_ws_node_2133330382 a schema:GeoCoordinates ;
+    schema:latitude "19.4217074"^^xsd:float ;
+    schema:longitude "-99.1604968"^^xsd:float .
+
+data:geo_ws_node_2134513013 a schema:GeoCoordinates ;
+    schema:latitude "19.4348742"^^xsd:float ;
+    schema:longitude "-99.146706"^^xsd:float .
+
+data:geo_ws_node_2134513015 a schema:GeoCoordinates ;
+    schema:latitude "19.4324145"^^xsd:float ;
+    schema:longitude "-99.1548119"^^xsd:float .
+
+data:geo_ws_node_2425965082 a schema:GeoCoordinates ;
+    schema:latitude "19.2896153"^^xsd:float ;
+    schema:longitude "-99.014346"^^xsd:float .
+
+data:geo_ws_node_2682783369 a schema:GeoCoordinates ;
+    schema:latitude "19.439178"^^xsd:float ;
+    schema:longitude "-99.2032103"^^xsd:float .
+
+data:geo_ws_node_2981642741 a schema:GeoCoordinates ;
+    schema:latitude "19.4302864"^^xsd:float ;
+    schema:longitude "-99.1969769"^^xsd:float .
+
+data:geo_ws_node_3028723033 a schema:GeoCoordinates ;
+    schema:latitude "19.374039"^^xsd:float ;
+    schema:longitude "-99.1784754"^^xsd:float .
+
+data:geo_ws_node_3045991220 a schema:GeoCoordinates ;
+    schema:latitude "19.3687924"^^xsd:float ;
+    schema:longitude "-99.2638085"^^xsd:float .
+
+data:geo_ws_node_3048159910 a schema:GeoCoordinates ;
+    schema:latitude "19.3809246"^^xsd:float ;
+    schema:longitude "-99.1679333"^^xsd:float .
+
+data:geo_ws_node_3484587996 a schema:GeoCoordinates ;
+    schema:latitude "19.379135"^^xsd:float ;
+    schema:longitude "-99.1564383"^^xsd:float .
+
+data:geo_ws_node_3492948616 a schema:GeoCoordinates ;
+    schema:latitude "19.3401485"^^xsd:float ;
+    schema:longitude "-99.1900162"^^xsd:float .
+
+data:geo_ws_node_3517364982 a schema:GeoCoordinates ;
+    schema:latitude "19.3127388"^^xsd:float ;
+    schema:longitude "-99.1362888"^^xsd:float .
+
+data:geo_ws_node_3613015484 a schema:GeoCoordinates ;
+    schema:latitude "19.5058368"^^xsd:float ;
+    schema:longitude "-99.1589805"^^xsd:float .
+
+data:geo_ws_node_3649527397 a schema:GeoCoordinates ;
+    schema:latitude "19.4064022"^^xsd:float ;
+    schema:longitude "-99.1717397"^^xsd:float .
+
+data:geo_ws_node_3657221917 a schema:GeoCoordinates ;
+    schema:latitude "19.3841182"^^xsd:float ;
+    schema:longitude "-99.0829431"^^xsd:float .
+
+data:geo_ws_node_3676904709 a schema:GeoCoordinates ;
+    schema:latitude "19.4097181"^^xsd:float ;
+    schema:longitude "-99.1729106"^^xsd:float .
+
+data:geo_ws_node_3677657438 a schema:GeoCoordinates ;
+    schema:latitude "19.4121767"^^xsd:float ;
+    schema:longitude "-99.1735455"^^xsd:float .
+
+data:geo_ws_node_3740432409 a schema:GeoCoordinates ;
+    schema:latitude "19.4314654"^^xsd:float ;
+    schema:longitude "-99.1827994"^^xsd:float .
+
+data:geo_ws_node_3777034201 a schema:GeoCoordinates ;
+    schema:latitude "19.3440686"^^xsd:float ;
+    schema:longitude "-99.1607476"^^xsd:float .
+
+data:geo_ws_node_3777061262 a schema:GeoCoordinates ;
+    schema:latitude "19.3357249"^^xsd:float ;
+    schema:longitude "-99.1807499"^^xsd:float .
+
+data:geo_ws_node_3954647606 a schema:GeoCoordinates ;
+    schema:latitude "19.3699923"^^xsd:float ;
+    schema:longitude "-99.0723028"^^xsd:float .
+
+data:geo_ws_node_4009126190 a schema:GeoCoordinates ;
+    schema:latitude "19.4198343"^^xsd:float ;
+    schema:longitude "-99.14012"^^xsd:float .
+
+data:geo_ws_node_4055689103 a schema:GeoCoordinates ;
+    schema:latitude "19.3617009"^^xsd:float ;
+    schema:longitude "-99.144931"^^xsd:float .
+
+data:geo_ws_node_4055689104 a schema:GeoCoordinates ;
+    schema:latitude "19.3630115"^^xsd:float ;
+    schema:longitude "-99.1461283"^^xsd:float .
+
+data:geo_ws_node_4101116891 a schema:GeoCoordinates ;
+    schema:latitude "19.3620048"^^xsd:float ;
+    schema:longitude "-99.1488215"^^xsd:float .
+
+data:geo_ws_node_4103943390 a schema:GeoCoordinates ;
+    schema:latitude "19.4069519"^^xsd:float ;
+    schema:longitude "-99.1730167"^^xsd:float .
+
+data:geo_ws_node_4148047313 a schema:GeoCoordinates ;
+    schema:latitude "19.3520776"^^xsd:float ;
+    schema:longitude "-99.1630246"^^xsd:float .
+
+data:geo_ws_node_4148050793 a schema:GeoCoordinates ;
+    schema:latitude "19.3514814"^^xsd:float ;
+    schema:longitude "-99.1636498"^^xsd:float .
+
+data:geo_ws_node_4190081121 a schema:GeoCoordinates ;
+    schema:latitude "19.3624472"^^xsd:float ;
+    schema:longitude "-99.1831224"^^xsd:float .
+
+data:geo_ws_node_4213001090 a schema:GeoCoordinates ;
+    schema:latitude "19.40998"^^xsd:float ;
+    schema:longitude "-99.1703021"^^xsd:float .
+
+data:geo_ws_node_4222791152 a schema:GeoCoordinates ;
+    schema:latitude "19.3922626"^^xsd:float ;
+    schema:longitude "-99.1791165"^^xsd:float .
+
+data:geo_ws_node_4252006143 a schema:GeoCoordinates ;
+    schema:latitude "19.3968729"^^xsd:float ;
+    schema:longitude "-99.1547967"^^xsd:float .
+
+data:geo_ws_node_4252008096 a schema:GeoCoordinates ;
+    schema:latitude "19.417507"^^xsd:float ;
+    schema:longitude "-99.1569442"^^xsd:float .
+
+data:geo_ws_node_4268154254 a schema:GeoCoordinates ;
+    schema:latitude "19.3553144"^^xsd:float ;
+    schema:longitude "-99.1502424"^^xsd:float .
+
+data:geo_ws_node_4332340314 a schema:GeoCoordinates ;
+    schema:latitude "19.430727"^^xsd:float ;
+    schema:longitude "-99.197493"^^xsd:float .
+
+data:geo_ws_node_4337116290 a schema:GeoCoordinates ;
+    schema:latitude "19.437213"^^xsd:float ;
+    schema:longitude "-99.1868864"^^xsd:float .
+
+data:geo_ws_node_4340195747 a schema:GeoCoordinates ;
+    schema:latitude "19.3481673"^^xsd:float ;
+    schema:longitude "-99.1694442"^^xsd:float .
+
+data:geo_ws_node_4340248803 a schema:GeoCoordinates ;
+    schema:latitude "19.3488171"^^xsd:float ;
+    schema:longitude "-99.1716262"^^xsd:float .
+
+data:geo_ws_node_4348835091 a schema:GeoCoordinates ;
+    schema:latitude "19.3482498"^^xsd:float ;
+    schema:longitude "-99.1606896"^^xsd:float .
+
+data:geo_ws_node_4400539790 a schema:GeoCoordinates ;
+    schema:latitude "19.366972"^^xsd:float ;
+    schema:longitude "-99.1457217"^^xsd:float .
+
+data:geo_ws_node_4440588590 a schema:GeoCoordinates ;
+    schema:latitude "19.3738739"^^xsd:float ;
+    schema:longitude "-99.1556192"^^xsd:float .
+
+data:geo_ws_node_4454347791 a schema:GeoCoordinates ;
+    schema:latitude "19.2768715"^^xsd:float ;
+    schema:longitude "-99.2092565"^^xsd:float .
+
+data:geo_ws_node_4470120166 a schema:GeoCoordinates ;
+    schema:latitude "19.4144142"^^xsd:float ;
+    schema:longitude "-99.1665671"^^xsd:float .
+
+data:geo_ws_node_4532801505 a schema:GeoCoordinates ;
+    schema:latitude "19.4302813"^^xsd:float ;
+    schema:longitude "-99.1929935"^^xsd:float .
+
+data:geo_ws_node_4606028197 a schema:GeoCoordinates ;
+    schema:latitude "19.4281117"^^xsd:float ;
+    schema:longitude "-99.1379609"^^xsd:float .
+
+data:geo_ws_node_4622762992 a schema:GeoCoordinates ;
+    schema:latitude "19.3794234"^^xsd:float ;
+    schema:longitude "-99.1793928"^^xsd:float .
+
+data:geo_ws_node_4629686381 a schema:GeoCoordinates ;
+    schema:latitude "19.387575"^^xsd:float ;
+    schema:longitude "-99.2476895"^^xsd:float .
+
+data:geo_ws_node_4657810590 a schema:GeoCoordinates ;
+    schema:latitude "19.4156299"^^xsd:float ;
+    schema:longitude "-99.1729258"^^xsd:float .
+
+data:geo_ws_node_4701787576 a schema:GeoCoordinates ;
+    schema:latitude "19.4297128"^^xsd:float ;
+    schema:longitude "-99.1630521"^^xsd:float .
+
+data:geo_ws_node_4750114402 a schema:GeoCoordinates ;
+    schema:latitude "19.3356161"^^xsd:float ;
+    schema:longitude "-99.1608985"^^xsd:float .
+
+data:geo_ws_node_4825811221 a schema:GeoCoordinates ;
+    schema:latitude "19.4243681"^^xsd:float ;
+    schema:longitude "-99.1845926"^^xsd:float .
+
+data:geo_ws_node_484177105 a schema:GeoCoordinates ;
+    schema:latitude "19.432335"^^xsd:float ;
+    schema:longitude "-99.1643219"^^xsd:float .
+
+data:geo_ws_node_5018934406 a schema:GeoCoordinates ;
+    schema:latitude "19.3889306"^^xsd:float ;
+    schema:longitude "-99.2037076"^^xsd:float .
+
+data:geo_ws_node_5022838521 a schema:GeoCoordinates ;
+    schema:latitude "19.4073923"^^xsd:float ;
+    schema:longitude "-99.1602992"^^xsd:float .
+
+data:geo_ws_node_5161034512 a schema:GeoCoordinates ;
+    schema:latitude "19.4365769"^^xsd:float ;
+    schema:longitude "-99.1527662"^^xsd:float .
+
+data:geo_ws_node_5189141821 a schema:GeoCoordinates ;
+    schema:latitude "19.3248885"^^xsd:float ;
+    schema:longitude "-99.180899"^^xsd:float .
+
+data:geo_ws_node_5193083423 a schema:GeoCoordinates ;
+    schema:latitude "19.2917006"^^xsd:float ;
+    schema:longitude "-99.2171087"^^xsd:float .
+
+data:geo_ws_node_5196890403 a schema:GeoCoordinates ;
+    schema:latitude "19.3297947"^^xsd:float ;
+    schema:longitude "-99.2159943"^^xsd:float .
+
+data:geo_ws_node_5203619721 a schema:GeoCoordinates ;
+    schema:latitude "19.3451952"^^xsd:float ;
+    schema:longitude "-99.1702025"^^xsd:float .
+
+data:geo_ws_node_5365472668 a schema:GeoCoordinates ;
+    schema:latitude "19.4300806"^^xsd:float ;
+    schema:longitude "-99.2068232"^^xsd:float .
+
+data:geo_ws_node_5371748978 a schema:GeoCoordinates ;
+    schema:latitude "19.4209149"^^xsd:float ;
+    schema:longitude "-99.0947538"^^xsd:float .
+
+data:geo_ws_node_5438876722 a schema:GeoCoordinates ;
+    schema:latitude "19.3511825"^^xsd:float ;
+    schema:longitude "-99.1631874"^^xsd:float .
+
+data:geo_ws_node_5494944435 a schema:GeoCoordinates ;
+    schema:latitude "19.4396943"^^xsd:float ;
+    schema:longitude "-99.202852"^^xsd:float .
+
+data:geo_ws_node_5618552421 a schema:GeoCoordinates ;
+    schema:latitude "19.3667526"^^xsd:float ;
+    schema:longitude "-99.2631787"^^xsd:float .
+
+data:geo_ws_node_5635154421 a schema:GeoCoordinates ;
+    schema:latitude "19.347149"^^xsd:float ;
+    schema:longitude "-99.1509675"^^xsd:float .
+
+data:geo_ws_node_5873077053 a schema:GeoCoordinates ;
+    schema:latitude "19.4180611"^^xsd:float ;
+    schema:longitude "-99.089084"^^xsd:float .
+
+data:geo_ws_node_5912641388 a schema:GeoCoordinates ;
+    schema:latitude "19.3541619"^^xsd:float ;
+    schema:longitude "-99.1667202"^^xsd:float .
+
+data:geo_ws_node_6220140985 a schema:GeoCoordinates ;
+    schema:latitude "19.4212546"^^xsd:float ;
+    schema:longitude "-99.1715752"^^xsd:float .
+
+data:geo_ws_node_6252122585 a schema:GeoCoordinates ;
+    schema:latitude "19.4131511"^^xsd:float ;
+    schema:longitude "-99.1642188"^^xsd:float .
+
+data:geo_ws_node_6279065885 a schema:GeoCoordinates ;
+    schema:latitude "19.403375"^^xsd:float ;
+    schema:longitude "-99.1850527"^^xsd:float .
+
+data:geo_ws_node_6281765686 a schema:GeoCoordinates ;
+    schema:latitude "19.3868555"^^xsd:float ;
+    schema:longitude "-99.1764014"^^xsd:float .
+
+data:geo_ws_node_6366212785 a schema:GeoCoordinates ;
+    schema:latitude "19.4135082"^^xsd:float ;
+    schema:longitude "-99.163012"^^xsd:float .
+
+data:geo_ws_node_6983205251 a schema:GeoCoordinates ;
+    schema:latitude "19.4359083"^^xsd:float ;
+    schema:longitude "-99.1389622"^^xsd:float .
+
+data:geo_ws_node_7070336785 a schema:GeoCoordinates ;
+    schema:latitude "19.4148845"^^xsd:float ;
+    schema:longitude "-99.1698696"^^xsd:float .
+
+data:geo_ws_node_7364557911 a schema:GeoCoordinates ;
+    schema:latitude "19.3557863"^^xsd:float ;
+    schema:longitude "-99.276221"^^xsd:float .
+
+data:geo_ws_node_8406305035 a schema:GeoCoordinates ;
+    schema:latitude "19.4199893"^^xsd:float ;
+    schema:longitude "-99.1673126"^^xsd:float .
+
+data:geo_ws_node_8603455242 a schema:GeoCoordinates ;
+    schema:latitude "19.347683"^^xsd:float ;
+    schema:longitude "-99.0249145"^^xsd:float .
+
+data:geo_ws_node_8685657239 a schema:GeoCoordinates ;
+    schema:latitude "19.4144642"^^xsd:float ;
+    schema:longitude "-99.2443013"^^xsd:float .
+
+data:geo_ws_node_8843433651 a schema:GeoCoordinates ;
+    schema:latitude "19.3743734"^^xsd:float ;
+    schema:longitude "-99.2526362"^^xsd:float .
+
+data:geo_ws_node_8843502571 a schema:GeoCoordinates ;
+    schema:latitude "19.3600051"^^xsd:float ;
+    schema:longitude "-99.140726"^^xsd:float .
+
+data:geo_ws_node_8952630421 a schema:GeoCoordinates ;
+    schema:latitude "19.3635003"^^xsd:float ;
+    schema:longitude "-99.1527946"^^xsd:float .
+
+data:geo_ws_node_9029813924 a schema:GeoCoordinates ;
+    schema:latitude "19.4092879"^^xsd:float ;
+    schema:longitude "-99.1764664"^^xsd:float .
+
+data:geo_ws_node_9180716519 a schema:GeoCoordinates ;
+    schema:latitude "19.4083113"^^xsd:float ;
+    schema:longitude "-99.1800091"^^xsd:float .
+
+data:geo_ws_node_9220123617 a schema:GeoCoordinates ;
+    schema:latitude "19.4068846"^^xsd:float ;
+    schema:longitude "-99.1599318"^^xsd:float .
+
+data:geo_ws_node_9222028142 a schema:GeoCoordinates ;
+    schema:latitude "19.442113"^^xsd:float ;
+    schema:longitude "-99.1637985"^^xsd:float .
+
+data:geo_ws_node_9251312117 a schema:GeoCoordinates ;
+    schema:latitude "19.4144317"^^xsd:float ;
+    schema:longitude "-99.1690972"^^xsd:float .
+
+data:geo_ws_node_9464711727 a schema:GeoCoordinates ;
+    schema:latitude "19.3374898"^^xsd:float ;
+    schema:longitude "-99.1214969"^^xsd:float .
+
+data:geo_ws_node_9582856819 a schema:GeoCoordinates ;
+    schema:latitude "19.4175108"^^xsd:float ;
+    schema:longitude "-99.1651926"^^xsd:float .
+
+data:geo_ws_node_9630394644 a schema:GeoCoordinates ;
+    schema:latitude "19.4382494"^^xsd:float ;
+    schema:longitude "-99.1930914"^^xsd:float .
+
+data:geo_ws_node_9945775718 a schema:GeoCoordinates ;
+    schema:latitude "19.4399911"^^xsd:float ;
+    schema:longitude "-99.1600389"^^xsd:float .
+
+data:geo_ws_node_9977106390 a schema:GeoCoordinates ;
+    schema:latitude "19.3885518"^^xsd:float ;
+    schema:longitude "-99.2629615"^^xsd:float .
+
+data:geo_ws_way_1373541319 a schema:GeoCoordinates ;
+    schema:latitude "19.3488657"^^xsd:float ;
+    schema:longitude "-99.1688547"^^xsd:float .
+
+data:geo_ws_way_1373906241 a schema:GeoCoordinates ;
+    schema:latitude "19.3500045"^^xsd:float ;
+    schema:longitude "-99.1641489"^^xsd:float .
+
+data:geo_ws_way_1421029628 a schema:GeoCoordinates ;
+    schema:latitude "19.4121346"^^xsd:float ;
+    schema:longitude "-99.1806647"^^xsd:float .
+
+data:geo_ws_way_1421204586 a schema:GeoCoordinates ;
+    schema:latitude "19.4198481"^^xsd:float ;
+    schema:longitude "-99.1594331"^^xsd:float .
+
+data:geo_ws_way_245762120 a schema:GeoCoordinates ;
+    schema:latitude "19.3276102"^^xsd:float ;
+    schema:longitude "-99.1418582"^^xsd:float .
+
+data:geo_ws_way_30910897 a schema:GeoCoordinates ;
+    schema:latitude "19.3591079"^^xsd:float ;
+    schema:longitude "-99.1840026"^^xsd:float .
+
+data:geo_ws_way_412867348 a schema:GeoCoordinates ;
+    schema:latitude "19.2964201"^^xsd:float ;
+    schema:longitude "-99.2413988"^^xsd:float .
+
+data:geo_ws_way_526137961 a schema:GeoCoordinates ;
+    schema:latitude "19.3988733"^^xsd:float ;
+    schema:longitude "-99.1523829"^^xsd:float .
+
+data:geo_ws_way_526360839 a schema:GeoCoordinates ;
+    schema:latitude "19.3690072"^^xsd:float ;
+    schema:longitude "-99.156026"^^xsd:float .
+
+data:geo_ws_way_526466466 a schema:GeoCoordinates ;
+    schema:latitude "19.3917108"^^xsd:float ;
+    schema:longitude "-99.1612121"^^xsd:float .
+
+data:geo_ws_way_527637680 a schema:GeoCoordinates ;
+    schema:latitude "19.4419034"^^xsd:float ;
+    schema:longitude "-99.1715452"^^xsd:float .
+
+data:geo_ws_way_536477943 a schema:GeoCoordinates ;
+    schema:latitude "19.3286305"^^xsd:float ;
+    schema:longitude "-99.2123933"^^xsd:float .
+
+data:geo_ws_way_54580360 a schema:GeoCoordinates ;
+    schema:latitude "19.3048187"^^xsd:float ;
+    schema:longitude "-99.1022689"^^xsd:float .
+
+data:geo_ws_way_554780516 a schema:GeoCoordinates ;
+    schema:latitude "19.323214"^^xsd:float ;
+    schema:longitude "-99.0758454"^^xsd:float .
+
+data:geo_ws_way_556915529 a schema:GeoCoordinates ;
+    schema:latitude "19.4211544"^^xsd:float ;
+    schema:longitude "-99.0972752"^^xsd:float .
+
+data:geo_ws_way_608461425 a schema:GeoCoordinates ;
+    schema:latitude "19.4177686"^^xsd:float ;
+    schema:longitude "-99.1022725"^^xsd:float .
+
+data:geo_ws_way_671951762 a schema:GeoCoordinates ;
+    schema:latitude "19.3838697"^^xsd:float ;
+    schema:longitude "-99.1864586"^^xsd:float .
+
+data:geo_ws_way_719957490 a schema:GeoCoordinates ;
+    schema:latitude "19.3581238"^^xsd:float ;
+    schema:longitude "-99.2686319"^^xsd:float .
+
+data:geo_ws_way_787999878 a schema:GeoCoordinates ;
+    schema:latitude "19.2223454"^^xsd:float ;
+    schema:longitude "-98.9954289"^^xsd:float .
+
+data:geo_ws_way_790589543 a schema:GeoCoordinates ;
+    schema:latitude "19.2034237"^^xsd:float ;
+    schema:longitude "-99.0464207"^^xsd:float .
+
+data:geo_ws_way_919752027 a schema:GeoCoordinates ;
+    schema:latitude "19.3778447"^^xsd:float ;
+    schema:longitude "-99.175602"^^xsd:float .
+
+data:geo_ws_way_927367051 a schema:GeoCoordinates ;
+    schema:latitude "19.3329258"^^xsd:float ;
+    schema:longitude "-99.1730763"^^xsd:float .
+
+data:feature_internet_yes a schema:LocationFeatureSpecification ;
+    schema:name "Internet Access"@en ;
+    schema:value "yes"^^xsd:string .
+
+data:feature_internet_wlan a schema:LocationFeatureSpecification ;
+    schema:name "Internet Access"@en ;
+    schema:value "wlan"^^xsd:string .
+

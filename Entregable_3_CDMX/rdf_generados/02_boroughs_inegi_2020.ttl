@@ -1,0 +1,293 @@
+@prefix data: <http://datos.utpl.edu.ec/cdmx/resource/> .
+@prefix schema: <https://schema.org/> .
+@prefix vocab: <http://datos.utpl.edu.ec/cdmx/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+data:borough_09002_population a schema:Observation ;
+    schema:name "Población total 2020 - Azcapotzalco"@es ;
+    schema:observationAbout data:borough_09002 ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:value 432205 .
+
+data:borough_09003_population a schema:Observation ;
+    schema:name "Población total 2020 - Coyoacán"@es ;
+    schema:observationAbout data:borough_09003 ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:value 614447 .
+
+data:borough_09004_population a schema:Observation ;
+    schema:name "Población total 2020 - Cuajimalpa de Morelos"@es ;
+    schema:observationAbout data:borough_09004 ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:value 217686 .
+
+data:borough_09005_population a schema:Observation ;
+    schema:name "Población total 2020 - Gustavo A. Madero"@es ;
+    schema:observationAbout data:borough_09005 ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:value 1173351 .
+
+data:borough_09006_population a schema:Observation ;
+    schema:name "Población total 2020 - Iztacalco"@es ;
+    schema:observationAbout data:borough_09006 ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:value 404695 .
+
+data:borough_09007_population a schema:Observation ;
+    schema:name "Población total 2020 - Iztapalapa"@es ;
+    schema:observationAbout data:borough_09007 ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:value 1835486 .
+
+data:borough_09008_population a schema:Observation ;
+    schema:name "Población total 2020 - La Magdalena Contreras"@es ;
+    schema:observationAbout data:borough_09008 ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:value 247622 .
+
+data:borough_09009_population a schema:Observation ;
+    schema:name "Población total 2020 - Milpa Alta"@es ;
+    schema:observationAbout data:borough_09009 ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:value 152685 .
+
+data:borough_09010_population a schema:Observation ;
+    schema:name "Población total 2020 - Álvaro Obregón"@es ;
+    schema:observationAbout data:borough_09010 ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:value 759137 .
+
+data:borough_09011_population a schema:Observation ;
+    schema:name "Población total 2020 - Tláhuac"@es ;
+    schema:observationAbout data:borough_09011 ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:value 392313 .
+
+data:borough_09012_population a schema:Observation ;
+    schema:name "Población total 2020 - Tlalpan"@es ;
+    schema:observationAbout data:borough_09012 ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:value 699928 .
+
+data:borough_09013_population a schema:Observation ;
+    schema:name "Población total 2020 - Xochimilco"@es ;
+    schema:observationAbout data:borough_09013 ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:value 442178 .
+
+data:borough_09014_population a schema:Observation ;
+    schema:name "Población total 2020 - Benito Juárez"@es ;
+    schema:observationAbout data:borough_09014 ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:value 434153 .
+
+data:borough_09015_population a schema:Observation ;
+    schema:name "Población total 2020 - Cuauhtémoc"@es ;
+    schema:observationAbout data:borough_09015 ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:value 545884 .
+
+data:borough_09016_population a schema:Observation ;
+    schema:name "Población total 2020 - Miguel Hidalgo"@es ;
+    schema:observationAbout data:borough_09016 ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:value 414470 .
+
+data:borough_09017_population a schema:Observation ;
+    schema:name "Población total 2020 - Venustiano Carranza"@es ;
+    schema:observationAbout data:borough_09017 ;
+    schema:observationDate "2020"^^xsd:gYear ;
+    schema:value 443704 .
+
+data:borough_09002 a vocab:Borough ;
+    vocab:computerPenetrationPct "64.74"^^xsd:float ;
+    vocab:dwellingsWithComputer 86856 ;
+    vocab:dwellingsWithInternet 105899 ;
+    vocab:dwellingsWithMobile 123961 ;
+    vocab:dwellingsWithoutICT 322 ;
+    vocab:dwellingsWithoutInternet 22687 ;
+    vocab:inegiCode "09002"^^xsd:string ;
+    vocab:inhabitedDwellings 134168 ;
+    vocab:internetPenetrationPct "78.93"^^xsd:float ;
+    schema:name "Azcapotzalco"@es .
+
+data:borough_09003 a vocab:Borough ;
+    vocab:computerPenetrationPct "69.75"^^xsd:float ;
+    vocab:dwellingsWithComputer 133587 ;
+    vocab:dwellingsWithInternet 157908 ;
+    vocab:dwellingsWithMobile 179280 ;
+    vocab:dwellingsWithoutICT 443 ;
+    vocab:dwellingsWithoutInternet 27008 ;
+    vocab:inegiCode "09003"^^xsd:string ;
+    vocab:inhabitedDwellings 191517 ;
+    vocab:internetPenetrationPct "82.45"^^xsd:float ;
+    schema:name "Coyoacán"@es .
+
+data:borough_09004 a vocab:Borough ;
+    vocab:computerPenetrationPct "62.37"^^xsd:float ;
+    vocab:dwellingsWithComputer 37693 ;
+    vocab:dwellingsWithInternet 46389 ;
+    vocab:dwellingsWithMobile 56543 ;
+    vocab:dwellingsWithoutICT 180 ;
+    vocab:dwellingsWithoutInternet 11961 ;
+    vocab:inegiCode "09004"^^xsd:string ;
+    vocab:inhabitedDwellings 60436 ;
+    vocab:internetPenetrationPct "76.76"^^xsd:float ;
+    schema:name "Cuajimalpa de Morelos"@es .
+
+data:borough_09005 a vocab:Borough ;
+    vocab:computerPenetrationPct "54.57"^^xsd:float ;
+    vocab:dwellingsWithComputer 185635 ;
+    vocab:dwellingsWithInternet 246278 ;
+    vocab:dwellingsWithMobile 306796 ;
+    vocab:dwellingsWithoutICT 1523 ;
+    vocab:dwellingsWithoutInternet 79559 ;
+    vocab:inegiCode "09005"^^xsd:string ;
+    vocab:inhabitedDwellings 340155 ;
+    vocab:internetPenetrationPct "72.4"^^xsd:float ;
+    schema:name "Gustavo A. Madero"@es .
+
+data:borough_09006 a vocab:Borough ;
+    vocab:computerPenetrationPct "61.48"^^xsd:float ;
+    vocab:dwellingsWithComputer 72374 ;
+    vocab:dwellingsWithInternet 91039 ;
+    vocab:dwellingsWithMobile 108707 ;
+    vocab:dwellingsWithoutICT 322 ;
+    vocab:dwellingsWithoutInternet 21763 ;
+    vocab:inegiCode "09006"^^xsd:string ;
+    vocab:inhabitedDwellings 117720 ;
+    vocab:internetPenetrationPct "77.34"^^xsd:float ;
+    schema:name "Iztacalco"@es .
+
+data:borough_09007 a vocab:Borough ;
+    vocab:computerPenetrationPct "48.98"^^xsd:float ;
+    vocab:dwellingsWithComputer 247057 ;
+    vocab:dwellingsWithInternet 349103 ;
+    vocab:dwellingsWithMobile 455216 ;
+    vocab:dwellingsWithoutICT 2489 ;
+    vocab:dwellingsWithoutInternet 132846 ;
+    vocab:inegiCode "09007"^^xsd:string ;
+    vocab:inhabitedDwellings 504365 ;
+    vocab:internetPenetrationPct "69.22"^^xsd:float ;
+    schema:name "Iztapalapa"@es .
+
+data:borough_09008 a vocab:Borough ;
+    vocab:computerPenetrationPct "55.37"^^xsd:float ;
+    vocab:dwellingsWithComputer 37699 ;
+    vocab:dwellingsWithInternet 50653 ;
+    vocab:dwellingsWithMobile 62286 ;
+    vocab:dwellingsWithoutICT 308 ;
+    vocab:dwellingsWithoutInternet 14893 ;
+    vocab:inegiCode "09008"^^xsd:string ;
+    vocab:inhabitedDwellings 68089 ;
+    vocab:internetPenetrationPct "74.39"^^xsd:float ;
+    schema:name "La Magdalena Contreras"@es .
+
+data:borough_09009 a vocab:Borough ;
+    vocab:computerPenetrationPct "35.54"^^xsd:float ;
+    vocab:dwellingsWithComputer 13896 ;
+    vocab:dwellingsWithInternet 19798 ;
+    vocab:dwellingsWithMobile 33845 ;
+    vocab:dwellingsWithoutICT 395 ;
+    vocab:dwellingsWithoutInternet 17031 ;
+    vocab:inegiCode "09009"^^xsd:string ;
+    vocab:inhabitedDwellings 39100 ;
+    vocab:internetPenetrationPct "50.63"^^xsd:float ;
+    schema:name "Milpa Alta"@es .
+
+data:borough_09010 a vocab:Borough ;
+    vocab:computerPenetrationPct "61.52"^^xsd:float ;
+    vocab:dwellingsWithComputer 134949 ;
+    vocab:dwellingsWithInternet 169135 ;
+    vocab:dwellingsWithMobile 203151 ;
+    vocab:dwellingsWithoutICT 755 ;
+    vocab:dwellingsWithoutInternet 41663 ;
+    vocab:inegiCode "09010"^^xsd:string ;
+    vocab:inhabitedDwellings 219354 ;
+    vocab:internetPenetrationPct "77.11"^^xsd:float ;
+    schema:name "Álvaro Obregón"@es .
+
+data:borough_09011 a vocab:Borough ;
+    vocab:computerPenetrationPct "47.57"^^xsd:float ;
+    vocab:dwellingsWithComputer 50871 ;
+    vocab:dwellingsWithInternet 71996 ;
+    vocab:dwellingsWithMobile 96419 ;
+    vocab:dwellingsWithoutICT 648 ;
+    vocab:dwellingsWithoutInternet 29742 ;
+    vocab:inegiCode "09011"^^xsd:string ;
+    vocab:inhabitedDwellings 106935 ;
+    vocab:internetPenetrationPct "67.33"^^xsd:float ;
+    schema:name "Tláhuac"@es .
+
+data:borough_09012 a vocab:Borough ;
+    vocab:computerPenetrationPct "59.55"^^xsd:float ;
+    vocab:dwellingsWithComputer 120475 ;
+    vocab:dwellingsWithInternet 151857 ;
+    vocab:dwellingsWithMobile 188352 ;
+    vocab:dwellingsWithoutICT 796 ;
+    vocab:dwellingsWithoutInternet 42808 ;
+    vocab:inegiCode "09012"^^xsd:string ;
+    vocab:inhabitedDwellings 202318 ;
+    vocab:internetPenetrationPct "75.06"^^xsd:float ;
+    schema:name "Tlalpan"@es .
+
+data:borough_09013 a vocab:Borough ;
+    vocab:computerPenetrationPct "50.03"^^xsd:float ;
+    vocab:dwellingsWithComputer 58591 ;
+    vocab:dwellingsWithInternet 77848 ;
+    vocab:dwellingsWithMobile 106703 ;
+    vocab:dwellingsWithoutICT 691 ;
+    vocab:dwellingsWithoutInternet 33888 ;
+    vocab:inegiCode "09013"^^xsd:string ;
+    vocab:inhabitedDwellings 117113 ;
+    vocab:internetPenetrationPct "66.47"^^xsd:float ;
+    schema:name "Xochimilco"@es .
+
+data:borough_09014 a vocab:Borough ;
+    vocab:computerPenetrationPct "85.02"^^xsd:float ;
+    vocab:dwellingsWithComputer 149689 ;
+    vocab:dwellingsWithInternet 161786 ;
+    vocab:dwellingsWithMobile 170360 ;
+    vocab:dwellingsWithoutICT 191 ;
+    vocab:dwellingsWithoutInternet 10638 ;
+    vocab:inegiCode "09014"^^xsd:string ;
+    vocab:inhabitedDwellings 176053 ;
+    vocab:internetPenetrationPct "91.9"^^xsd:float ;
+    schema:name "Benito Juárez"@es .
+
+data:borough_09015 a vocab:Borough ;
+    vocab:computerPenetrationPct "66.66"^^xsd:float ;
+    vocab:dwellingsWithComputer 130963 ;
+    vocab:dwellingsWithInternet 157682 ;
+    vocab:dwellingsWithMobile 183557 ;
+    vocab:dwellingsWithoutICT 632 ;
+    vocab:dwellingsWithoutInternet 31274 ;
+    vocab:inegiCode "09015"^^xsd:string ;
+    vocab:inhabitedDwellings 196466 ;
+    vocab:internetPenetrationPct "80.26"^^xsd:float ;
+    schema:name "Cuauhtémoc"@es .
+
+data:borough_09016 a vocab:Borough ;
+    vocab:computerPenetrationPct "74.7"^^xsd:float ;
+    vocab:dwellingsWithComputer 109631 ;
+    vocab:dwellingsWithInternet 124777 ;
+    vocab:dwellingsWithMobile 137103 ;
+    vocab:dwellingsWithoutICT 419 ;
+    vocab:dwellingsWithoutInternet 15787 ;
+    vocab:inegiCode "09016"^^xsd:string ;
+    vocab:inhabitedDwellings 146762 ;
+    vocab:internetPenetrationPct "85.02"^^xsd:float ;
+    schema:name "Miguel Hidalgo"@es .
+
+data:borough_09017 a vocab:Borough ;
+    vocab:computerPenetrationPct "58.51"^^xsd:float ;
+    vocab:dwellingsWithComputer 79437 ;
+    vocab:dwellingsWithInternet 102008 ;
+    vocab:dwellingsWithMobile 124244 ;
+    vocab:dwellingsWithoutICT 414 ;
+    vocab:dwellingsWithoutInternet 27580 ;
+    vocab:inegiCode "09017"^^xsd:string ;
+    vocab:inhabitedDwellings 135768 ;
+    vocab:internetPenetrationPct "75.13"^^xsd:float ;
+    schema:name "Venustiano Carranza"@es .
+
